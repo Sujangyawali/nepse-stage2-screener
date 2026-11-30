@@ -2,10 +2,10 @@ name: Daily scrape and screen
 
 on:
   schedule:
-    # 09:45 UTC = 15:30 Asia/Kathmandu (NPT, UTC+5:45) — after NEPSE's ~15:00 NPT close,
+    # 10:15 UTC = 16:00 Asia/Kathmandu (NPT, UTC+5:45) — after NEPSE's ~15:00 NPT close,
     # Monday-Friday (NEPSE's trading week since July 2026; it was Sunday-Thursday before).
-    # Days are UTC weekday numbers, 1=Mon..5=Fri; 09:45 UTC is the same calendar day in NPT.
-    - cron: "45 9 * * 1-5"
+    # Days are UTC weekday numbers, 1=Mon..5=Fri; 10:15 UTC is the same calendar day in NPT.
+    - cron: "15 10 * * 1-5"
   workflow_dispatch:
 
 permissions:
