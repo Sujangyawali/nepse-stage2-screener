@@ -37,7 +37,7 @@ flowchart TB
     end
 
     subgraph CI["GitHub Actions (scheduled + manual)"]
-        B1["daily_scrape.yml\ncron: 30 10 * * 1-5 (UTC)\n= 16:15 NPT, Mon-Fri"]
+        B1["daily_scrape.yml\ncron: 15 10 * * 1-5 (UTC)\n= 16:00 NPT, Mon-Fri"]
         B2["backfill.yml\nworkflow_dispatch only"]
         C["scripts/run_daily.py\n(orchestrator)"]
         D["scraper/*\n(fetch, parse, normalize, store)"]
