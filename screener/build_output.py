@@ -342,14 +342,6 @@ def run(write_history_for_all: bool = False) -> dict:
 
     (DOCS_DATA_DIR / "candidates.json").write_text(json.dumps(_json_safe(candidates), indent=2))
 
-    meta = {
-        "generated_at": candidates["generated_at"],
-        "as_of_trading_date": candidates["as_of_trading_date"],
-        "universe_size": candidates["universe_size"],
-        "candidates_count": candidates["candidates_count"],
-    }
-    (DOCS_DATA_DIR / "meta.json").write_text(json.dumps(meta, indent=2))
-
     activity = build_market_activity(histories, candidates["stocks"], candidates["as_of_trading_date"])
     (DOCS_DATA_DIR / "market_activity.json").write_text(json.dumps(_json_safe(activity), indent=2))
 
@@ -368,12 +360,24 @@ def run(write_history_for_all: bool = False) -> dict:
             if stale.stem not in symbols_to_chart:
                 stale.unlink()
 
+    charted = []
     for symbol in symbols_to_chart:
         df = histories.get(symbol)
         if df is None or df.empty:
             continue
         chart_data = write_history_json(symbol, df)
         (history_dir / f"{symbol}.json").write_text(json.dumps(_json_safe(chart_data), indent=2))
+        charted.append(symbol)
+
+    # The dashboard uses chart_symbols to decide which rows open an inline chart preview.
+    meta = {
+        "generated_at": candidates["generated_at"],
+        "as_of_trading_date": candidates["as_of_trading_date"],
+        "universe_size": candidates["universe_size"],
+        "candidates_count": candidates["candidates_count"],
+        "chart_symbols": sorted(charted),
+    }
+    (DOCS_DATA_DIR / "meta.json").write_text(json.dumps(meta, indent=2))
 
     return candidates
 

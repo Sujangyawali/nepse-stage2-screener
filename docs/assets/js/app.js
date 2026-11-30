@@ -63,13 +63,126 @@
     });
   }
 
-  function linkRowsToStockPage(body) {
-    body.querySelectorAll("tr").forEach((row) => {
-      row.addEventListener("click", () => {
-        window.location.href = `stock.html?symbol=${encodeURIComponent(row.dataset.symbol)}`;
-      });
+  function stockPageUrl(symbol) {
+    return `stock.html?symbol=${encodeURIComponent(symbol)}`;
+  }
+
+  // ---- Inline chart quick-view ------------------------------------------------------
+  // Clicking a row whose symbol has a published chart opens the chart in a row right
+  // below it (one at a time); other rows go to the stock page as before.
+
+  const preview = { chartSymbols: null, body: null, symbol: null, view: null, histories: new Map() };
+
+  function loadHistory(symbol) {
+    if (!preview.histories.has(symbol)) {
+      preview.histories.set(symbol, fetch(`data/history/${encodeURIComponent(symbol)}.json`)
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null));
+    }
+    return preview.histories.get(symbol);
+  }
+
+  function closePreview() {
+    if (preview.view) preview.view.destroy();
+    document.querySelectorAll("tr.preview-row").forEach((tr) => tr.remove());
+    document.querySelectorAll("tr.previewing").forEach((tr) => tr.classList.remove("previewing"));
+    preview.view = preview.body = preview.symbol = null;
+  }
+
+  function previewSummary(symbol) {
+    const stock = screener.data && screener.data.stocks.find((s) => s.symbol === symbol);
+    const setup = setups.rows.find((s) => s.symbol === symbol);
+    const parts = [];
+    if (stock) {
+      parts.push(`#${stock.rank ?? "—"} · ${stock.score}/8`);
+      if (stock.rs_percentile !== null) parts.push(`RS ${fmt(stock.rs_percentile, 0)}`);
+      parts.push(`${fmt(stock.pct_from_52w_high, 1)}% from 52w high`);
+    }
+    let html = parts.map((p) => `<span>${p}</span>`).join("");
+    if (stock && stock.is_candidate) html += `<span class="badge pass">Stage 2</span>`;
+    if (setup) {
+      const st = SETUP_STATUS[setup.status];
+      html += `<span class="badge ${st.cls}">${st.label}</span><span>Pivot ${fmt(setup.pivot)} · Stop ${fmt(setup.stop)}</span>`;
+    }
+    return { stock, setup, html };
+  }
+
+  function sizePreview() {
+    // Keep the chart the width of the visible table area, even when the table scrolls sideways.
+    document.querySelectorAll(".preview").forEach((el) => {
+      el.style.width = `${el.closest(".table-wrap").clientWidth}px`;
     });
   }
+
+  function openPreview(row, body) {
+    closePreview();
+    const symbol = row.dataset.symbol;
+    const { stock, setup, html } = previewSummary(symbol);
+    const tr = document.createElement("tr");
+    tr.className = "preview-row";
+    tr.innerHTML = `
+      <td colspan="${row.children.length}">
+        <div class="preview">
+          <div class="preview-head">
+            <div class="preview-title">
+              <strong>${symbol}</strong>
+              <span class="muted">${stock ? [stock.name, stock.sector].filter(Boolean).join(" · ") : ""}</span>
+              <div class="preview-facts">${html}</div>
+            </div>
+            <div class="preview-actions">
+              <button type="button" class="chart-btn" data-act="reset">Reset view</button>
+              <a class="chart-btn" href="${stockPageUrl(symbol)}">Full details &rarr;</a>
+              <button type="button" class="chart-btn" data-act="close" aria-label="Close chart">&times;</button>
+            </div>
+          </div>
+          <div class="chart-card preview-card">
+            <div class="chart-legend"></div>
+            <div class="chart-wrap preview-chart"><p class="status preview-msg">Loading chart…</p></div>
+          </div>
+        </div>
+      </td>`;
+    tr.addEventListener("click", (e) => e.stopPropagation());
+    tr.querySelector('[data-act="close"]').addEventListener("click", closePreview);
+    tr.querySelector('[data-act="reset"]').addEventListener("click", () => preview.view && preview.view.reset());
+    row.after(tr);
+    row.classList.add("previewing");
+    preview.body = body;
+    preview.symbol = symbol;
+    sizePreview();
+    tr.scrollIntoView({ block: "nearest", behavior: "smooth" });
+
+    loadHistory(symbol).then((history) => {
+      if (preview.symbol !== symbol || !tr.isConnected) return; // closed or replaced meanwhile
+      const wrap = tr.querySelector(".preview-chart");
+      if (!history) {
+        wrap.innerHTML = `<p class="status preview-msg">No chart published for ${symbol}.
+          <a href="${stockPageUrl(symbol)}">Open the stock page</a>.</p>`;
+        return;
+      }
+      wrap.innerHTML = "";
+      preview.view = StockChart.create(wrap, tr.querySelector(".chart-legend"), history, { setup, initialBars: 130 });
+    });
+  }
+
+  function wireRows(body) {
+    // A re-render (sort) replaces the rows: drop the old chart, reopen it under the same stock.
+    const reopen = preview.body === body ? preview.symbol : null;
+    if (reopen) { if (preview.view) preview.view.destroy(); preview.view = preview.body = preview.symbol = null; }
+    body.querySelectorAll("tr[data-symbol]").forEach((row) => {
+      const symbol = row.dataset.symbol;
+      const hasChart = !preview.chartSymbols || preview.chartSymbols.has(symbol);
+      if (hasChart) row.title = "Click for a quick chart";
+      row.addEventListener("click", () => {
+        if (!hasChart) { window.location.href = stockPageUrl(symbol); return; }
+        if (preview.body === body && preview.symbol === symbol) closePreview();
+        else openPreview(row, body);
+      });
+      if (reopen === symbol) openPreview(row, body);
+    });
+  }
+
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePreview(); });
+  window.addEventListener("resize", sizePreview);
 
   // Wires sortable headers; `table.sortKey/sortDir` hold the current order.
   function makeSortable(tableId, table) {
@@ -127,10 +240,10 @@
     if (!changes || !changes.previous_trading_date) { el.innerHTML = ""; return; }
     const reason = (d) => d.reasons.map((k) => CRITERIA_SHORT[k] || k).join(", ");
     const added = changes.new.length
-      ? changes.new.map((s) => `<a href="stock.html?symbol=${encodeURIComponent(s)}" class="chg-new">${s}</a>`).join(" ")
+      ? changes.new.map((s) => `<a href="${stockPageUrl(s)}" class="chg-new">${s}</a>`).join(" ")
       : "<span class=\"muted\">none</span>";
     const dropped = changes.dropped.length
-      ? changes.dropped.map((d) => `<a href="stock.html?symbol=${encodeURIComponent(d.symbol)}" class="chg-drop" title="Now ${d.score}/8 — fails: ${reason(d)}">${d.symbol}</a>`).join(" ")
+      ? changes.dropped.map((d) => `<a href="${stockPageUrl(d.symbol)}" class="chg-drop" title="Now ${d.score}/8 — fails: ${reason(d)}">${d.symbol}</a>`).join(" ")
       : "<span class=\"muted\">none</span>";
     el.innerHTML = `<span>Since ${changes.previous_trading_date}:</span>
       <span>New candidates: ${added}</span><span>Dropped: ${dropped}</span>`;
@@ -172,7 +285,7 @@
         <td>${stage2Cell(s)}</td>
       </tr>
     `).join("");
-    linkRowsToStockPage(body);
+    wireRows(body);
   };
 
   // ---- Setups & breakouts tab -------------------------------------------------------
@@ -225,7 +338,7 @@
           <td>${stage2}</td>
         </tr>`;
     }).join("");
-    linkRowsToStockPage(body);
+    wireRows(body);
   };
 
   // ---- Market activity tab --------------------------------------------------------
@@ -273,7 +386,7 @@
           <td>${stage2}</td>
         </tr>`;
     }).join("");
-    linkRowsToStockPage(body);
+    wireRows(body);
   };
 
   // ---- Tabs (hash-based, so links and the browser Back button keep the tab) -----
@@ -282,6 +395,7 @@
 
   function showTab(name) {
     const tab = TABS.includes(name) ? name : "screener";
+    closePreview();
     document.querySelectorAll(".tab-btn").forEach((btn) => {
       const active = btn.dataset.tab === tab;
       btn.classList.toggle("active", active);
@@ -302,6 +416,16 @@
   makeSortable("stocksTable", screener);
   makeSortable("activityTable", activity);
   makeSortable("setupsTable", setups);
+
+  // Which symbols have a published chart; until it loads, every row tries the quick-view.
+  fetch("data/meta.json")
+    .then((r) => (r.ok ? r.json() : null))
+    .then((meta) => {
+      if (!meta || !Array.isArray(meta.chart_symbols)) return;
+      preview.chartSymbols = new Set(meta.chart_symbols);
+      [screener, setups, activity].filter((t) => t.data).forEach((t) => t.render());
+    })
+    .catch((err) => console.error(err));
 
   fetch("data/setups.json")
     .then((r) => (r.ok ? r.json() : null))

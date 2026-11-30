@@ -246,3 +246,40 @@ a { color: var(--accent); }
 @media (max-width: 640px) {
   .market-banner { flex-direction: column; align-items: flex-start; }
 }
+
+/* ---- Inline chart quick-view on the dashboard ---- */
+tbody tr.previewing { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+tbody tr.preview-row,
+tbody tr.preview-row:hover { background: none; cursor: default; }
+tr.preview-row > td { padding: 0; text-align: left; white-space: normal; }
+.preview {
+  position: sticky;
+  left: 0;
+  box-sizing: border-box;
+  padding: 0.6rem 0.6rem 0.8rem;
+}
+.preview-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.preview-title strong { font-size: 1.05rem; margin-right: 0.4rem; }
+.preview-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.preview-actions { display: flex; gap: 0.4rem; }
+.preview-actions a.chart-btn { text-decoration: none; }
+.preview-card { margin: 0.6rem 0 0; }
+.preview-chart { height: 400px; }
+.preview-msg { padding: 1rem; margin: 0; }
+@media (max-width: 640px) {
+  .preview-chart { height: 300px; }
+}

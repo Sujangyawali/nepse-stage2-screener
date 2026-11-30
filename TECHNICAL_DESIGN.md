@@ -99,8 +99,9 @@ Everything is free at this scale and requires no credentials to operate.
 | `screener/universe.py` | Cross-sectional Relative Strength percentile ranking (price-return based) |
 | `screener/build_output.py` | Orchestrates a full run: loads history, evaluates every symbol, writes `docs/data/*.json`, prunes stale history files |
 | `scripts/run_daily.py` | Single entrypoint for CI and local dev: scrape → filter to equities → store → screen → publish. Distinguishes "no new session" (clean no-op) from real failure (non-zero exit) |
-| `docs/index.html` + `assets/js/app.js` | Candidate list dashboard, client-side sortable table |
-| `docs/stock.html` + `assets/js/stock.js` | Per-stock detail: candlestick + volume chart with AMA 20/50/150/200 (TradingView Lightweight Charts, vendored), hover legend, 8-criterion scorecard |
+| `docs/index.html` + `assets/js/app.js` | Dashboard: sortable Screener / Setups / Market Activity tables. Clicking a row whose symbol is in `meta.json`'s `chart_symbols` opens an inline chart quick-view under it (others link to the stock page) |
+| `docs/assets/js/chart.js` | Shared chart (candles, volume, AMA 20/50/150/200, pivot/stop lines, hover legend) used by the quick-view and the stock page |
+| `docs/stock.html` + `assets/js/stock.js` | Per-stock detail: full-size chart (via `chart.js`, TradingView Lightweight Charts, vendored) and the 8-criterion scorecard |
 | `.github/workflows/daily_scrape.yml` | Scheduled automation — the only thing that runs unattended |
 | `.github/workflows/backfill.yml` | Manual-only: re-run historical backfill and/or refresh sector classification |
 
