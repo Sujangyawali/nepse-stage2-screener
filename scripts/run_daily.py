@@ -6,6 +6,9 @@ daily_scrape.yml) and local development.
 Distinguishes two outcomes deliberately:
   - No new trading session yet (as_of date unchanged since the last run): a clean,
     expected no-op. Exits 0 without touching history or docs/data.
+  - Market still open (the page already shows today's session but it's before
+    MARKET_SETTLED_AT NPT): also a clean no-op. Storing those mid-session prices would
+    leave a partial bar as the day's final one, since the day is then marked processed.
   - Any scrape/parse/screen failure: propagates as a non-zero exit so CI goes red.
     Relying on "no git diff" alone to detect problems would silently mask a real
     break on a day that happens to legitimately produce no new row.
@@ -13,7 +16,7 @@ Distinguishes two outcomes deliberately:
 import argparse
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, time
 
 from scraper.config import LAST_RUN_PATH, TIMEZONE
 from scraper.fetch_today import fetch_today_html
@@ -22,6 +25,19 @@ from scraper.parse import parse_as_of_date, parse_today_rows
 from scraper.sector_filter import load_symbols_meta
 from scraper.storage import upsert_rows
 from screener.build_output import run as run_screener
+
+
+# NEPSE trades 11:00-15:00 NPT; sharesansar's page is final shortly after the close.
+MARKET_SETTLED_AT = time(15, 15)
+
+
+def _now():
+    return datetime.now(TIMEZONE)
+
+
+def _session_still_open(as_of_date: str, now: datetime) -> bool:
+    """True if the page shows today's session before its prices have settled."""
+    return as_of_date == now.date().isoformat() and now.time() < MARKET_SETTLED_AT
 
 
 def _read_last_trading_date():
@@ -41,6 +57,14 @@ def _write_last_run(as_of_date: str):
 def main(write_history_for_all: bool = False) -> int:
     html = fetch_today_html()
     as_of_date = parse_as_of_date(html)
+
+    now = _now()
+    if _session_still_open(as_of_date, now):
+        print(
+            f"market session {as_of_date} not settled yet (now {now:%H:%M} NPT, "
+            f"prices are final after {MARKET_SETTLED_AT:%H:%M}) — skipping"
+        )
+        return 0
 
     last_trading_date = _read_last_trading_date()
     if last_trading_date == as_of_date:

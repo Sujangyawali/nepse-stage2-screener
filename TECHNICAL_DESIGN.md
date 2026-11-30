@@ -387,6 +387,11 @@ session" and exit 0 — this is expected, not a bug. Don't "fix" this by adding 
 lines; verify via `data/meta/last_run.json`'s `last_trading_date` before assuming
 something's wrong.
 
+Likewise, a run that lands while NEPSE is still trading (the page already shows today's
+date but it's before 15:15 NPT — a very late cron start, or a manual *Run workflow* at
+midday) logs "not settled yet" and exits 0 without storing anything, so the later run
+still records the final prices. See `MARKET_SETTLED_AT` in `scripts/run_daily.py`.
+
 ### 9.5 New IPOs invisible until manually classified
 
 **Symptom:** a stock you know is trading doesn't appear anywhere on the dashboard.
