@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T13:41:00.941704+05:45",
-  "as_of_trading_date": "2026-12-01",
+  "generated_at": "2026-12-03T18:18:46.037288+05:45",
+  "as_of_trading_date": "2026-12-03",
   "universe_size": 276,
-  "candidates_count": 13,
+  "candidates_count": 14,
   "chart_symbols": [
     "ADBL",
-    "BFC",
+    "BHCL",
     "CZBIL",
     "EBL",
     "GBIME",
@@ -13,7 +13,6 @@
     "GVL",
     "HBL",
     "HDL",
-    "HRL",
     "HURJA",
     "KBL",
     "KSBBL",
@@ -23,20 +22,20 @@
     "MBJC",
     "MBL",
     "MHNL",
+    "MLBL",
     "NABIL",
     "NBL",
     "NIMB",
     "PCBL",
     "PHCL",
+    "RFPL",
     "RSML",
     "SAHAS",
     "SANIMA",
     "SGHC",
     "SGHL",
-    "SHPC",
+    "SHL",
     "SOHL",
-    "SYPNL",
-    "TAMOR",
-    "USHEC"
+    "TAMOR"
   ]
 }
