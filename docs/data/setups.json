@@ -1,44 +1,11 @@
 {
-  "as_of_trading_date": "2026-12-15",
+  "as_of_trading_date": "2026-12-16",
   "min_score": 7,
   "counts": {
     "breakout": 0,
     "breakout_low_volume": 0,
-    "ready": 1,
+    "ready": 0,
     "forming": 0
   },
-  "stocks": [
-    {
-      "symbol": "ICFC",
-      "name": "ICFC Finance Limited",
-      "sector": "Finance",
-      "close": 610.1,
-      "change_pct": -0.31,
-      "status": "ready",
-      "breakout_type": null,
-      "pivot": 628.4,
-      "dist_to_pivot_pct": 3.0,
-      "stop": 594.7,
-      "risk_pct": 5.4,
-      "breakout_volume_ratio": 0.83,
-      "base_length": 118,
-      "base_depth_pct": 13.8,
-      "contractions_pct": [
-        9.8,
-        5.9,
-        6.7,
-        5.4
-      ],
-      "t_count": 4,
-      "is_vcp": true,
-      "tightness_pct": 5.5,
-      "volume_dry_up_ratio": 1.03,
-      "screener_rank": 14,
-      "score": 7,
-      "is_candidate": false,
-      "missing_criteria": [
-        "above_52w_low_25pct"
-      ]
-    }
-  ]
+  "stocks": []
 }
