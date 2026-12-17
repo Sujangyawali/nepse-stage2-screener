@@ -1,5 +1,5 @@
 {
-  "as_of_trading_date": "2026-12-16",
+  "as_of_trading_date": "2026-12-17",
   "top_n": 10,
   "categories": [
     "volume",
@@ -8,16 +8,16 @@
   ],
   "stocks": [
     {
-      "symbol": "NIMB",
-      "name": "Nepal Investment Mega Bank Limited",
-      "sector": "Commercial Bank",
-      "close": 217.7,
-      "change_pct": 1.54,
-      "volume": 971584.0,
-      "transactions": 1566.0,
-      "turnover": 212238579.0,
+      "symbol": "SHIVM",
+      "name": "Shivam Cements Limited",
+      "sector": "Manufacturing and Processing",
+      "close": 647.2,
+      "change_pct": -1.64,
+      "volume": 208064.0,
+      "transactions": 752.0,
+      "turnover": 135332518.4,
       "ranks": {
-        "volume": 1,
+        "volume": 2,
         "transactions": 1,
         "turnover": 1
       },
@@ -26,21 +26,21 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 12,
-      "score": 7,
+      "screener_rank": 78,
+      "score": 2,
       "is_candidate": false
     },
     {
-      "symbol": "BHCL",
-      "name": "Bikash Hydropower Company Limited",
-      "sector": "Hydropower",
-      "close": 585.0,
-      "change_pct": 4.3,
-      "volume": 238789.0,
-      "transactions": 819.0,
-      "turnover": 136723729.3,
+      "symbol": "NIMB",
+      "name": "Nepal Investment Mega Bank Limited",
+      "sector": "Commercial Bank",
+      "close": 216.2,
+      "change_pct": -0.69,
+      "volume": 360165.0,
+      "transactions": 594.0,
+      "turnover": 78113693.3,
       "ranks": {
-        "volume": 6,
+        "volume": 1,
         "transactions": 2,
         "turnover": 2
       },
@@ -49,21 +49,44 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 9,
-      "score": 8,
-      "is_candidate": true
+      "screener_rank": 11,
+      "score": 7,
+      "is_candidate": false
+    },
+    {
+      "symbol": "RFPL",
+      "name": "River Falls Power Limited",
+      "sector": "Hydropower",
+      "close": 377.0,
+      "change_pct": -0.5,
+      "volume": 148878.0,
+      "transactions": 419.0,
+      "turnover": 56534471.2,
+      "ranks": {
+        "volume": 7,
+        "transactions": 5,
+        "turnover": 4
+      },
+      "categories": [
+        "volume",
+        "transactions",
+        "turnover"
+      ],
+      "screener_rank": 38,
+      "score": 4,
+      "is_candidate": false
     },
     {
       "symbol": "GBIME",
       "name": "Global IME Bank Limited",
       "sector": "Commercial Bank",
-      "close": 283.0,
-      "change_pct": 0.57,
-      "volume": 235927.0,
-      "transactions": 468.0,
-      "turnover": 66839210.3,
+      "close": 282.0,
+      "change_pct": -0.35,
+      "volume": 163027.0,
+      "transactions": 383.0,
+      "turnover": 46124425.2,
       "ranks": {
-        "volume": 7,
+        "volume": 4,
         "transactions": 7,
         "turnover": 10
       },
@@ -77,101 +100,17 @@
       "is_candidate": true
     },
     {
-      "symbol": "PCBL",
-      "name": "Prime Commercial Bank Limited",
-      "sector": "Commercial Bank",
-      "close": 273.0,
-      "change_pct": -0.36,
-      "volume": 331200.0,
-      "transactions": 421.0,
-      "turnover": 90316569.4,
-      "ranks": {
-        "volume": 2,
-        "turnover": 4
-      },
-      "categories": [
-        "volume",
-        "turnover"
-      ],
-      "screener_rank": 58,
-      "score": 3,
-      "is_candidate": false
-    },
-    {
-      "symbol": "KBL",
-      "name": "Kumari Bank Limited",
-      "sector": "Commercial Bank",
-      "close": 234.2,
-      "change_pct": 0.34,
-      "volume": 301986.0,
-      "transactions": 407.0,
-      "turnover": 71062105.1,
-      "ranks": {
-        "volume": 3,
-        "turnover": 8
-      },
-      "categories": [
-        "volume",
-        "turnover"
-      ],
-      "screener_rank": 36,
-      "score": 4,
-      "is_candidate": false
-    },
-    {
-      "symbol": "GHL",
-      "name": "Ghalemdi Hydro Limited",
-      "sector": "Hydropower",
-      "close": 306.0,
-      "change_pct": -0.75,
-      "volume": 256730.0,
-      "transactions": 355.0,
-      "turnover": 79081585.6,
-      "ranks": {
-        "volume": 4,
-        "turnover": 5
-      },
-      "categories": [
-        "volume",
-        "turnover"
-      ],
-      "screener_rank": 57,
-      "score": 3,
-      "is_candidate": false
-    },
-    {
-      "symbol": "CFCL",
-      "name": "Central Finance Limited",
-      "sector": "Finance",
-      "close": 510.5,
-      "change_pct": -4.93,
-      "volume": 135874.0,
-      "transactions": 560.0,
-      "turnover": 70528046.5,
-      "ranks": {
-        "transactions": 4,
-        "turnover": 9
-      },
-      "categories": [
-        "transactions",
-        "turnover"
-      ],
-      "screener_rank": 122,
-      "score": 1,
-      "is_candidate": false
-    },
-    {
       "symbol": "LSL",
       "name": "Laxmi Sunrise Bank Limited",
       "sector": "Commercial Bank",
-      "close": 279.7,
-      "change_pct": 1.16,
-      "volume": 255594.0,
-      "transactions": 389.0,
-      "turnover": 71419961.6,
+      "close": 280.0,
+      "change_pct": 0.11,
+      "volume": 186841.0,
+      "transactions": 183.0,
+      "turnover": 52172791.5,
       "ranks": {
-        "volume": 5,
-        "turnover": 6
+        "volume": 3,
+        "turnover": 7
       },
       "categories": [
         "volume",
@@ -182,41 +121,115 @@
       "is_candidate": true
     },
     {
-      "symbol": "HBL",
-      "name": "Himalayan Bank Limited",
-      "sector": "Commercial Bank",
-      "close": 206.9,
-      "change_pct": 0.05,
-      "volume": 157130.0,
-      "transactions": 476.0,
-      "turnover": 32590060.0,
+      "symbol": "SIPD",
+      "name": "Shikhar Power Development Limited",
+      "sector": "Hydropower",
+      "close": 532.0,
+      "change_pct": 3.54,
+      "volume": 92208.0,
+      "transactions": 466.0,
+      "turnover": 48615420.3,
       "ranks": {
-        "volume": 9,
-        "transactions": 6
+        "transactions": 4,
+        "turnover": 8
       },
       "categories": [
-        "volume",
-        "transactions"
+        "transactions",
+        "turnover"
       ],
-      "screener_rank": 17,
-      "score": 7,
+      "screener_rank": 199,
+      "score": 0,
       "is_candidate": false
     },
     {
-      "symbol": "ADBL",
-      "name": "Agricultural Development Bank Limited",
-      "sector": "Commercial Bank",
-      "close": 359.0,
-      "change_pct": 0.56,
-      "volume": 198124.0,
-      "transactions": 231.0,
-      "turnover": 71205040.5,
+      "symbol": "RSML",
+      "name": "Reliance Spinning Mills Limited",
+      "sector": "Manufacturing and Processing",
+      "close": 2699.8,
+      "change_pct": -0.96,
+      "volume": 21130.0,
+      "transactions": 266.0,
+      "turnover": 57000929.7,
       "ranks": {
-        "volume": 8,
-        "turnover": 7
+        "turnover": 3
       },
       "categories": [
-        "volume",
+        "turnover"
+      ],
+      "screener_rank": 162,
+      "score": 0,
+      "is_candidate": false
+    },
+    {
+      "symbol": "SGHL",
+      "name": "Sanigad Hydro Limited",
+      "sector": "Hydropower",
+      "close": 453.0,
+      "change_pct": 2.3,
+      "volume": 54765.0,
+      "transactions": 584.0,
+      "turnover": 24624787.1,
+      "ranks": {
+        "transactions": 3
+      },
+      "categories": [
+        "transactions"
+      ],
+      "screener_rank": 165,
+      "score": 0,
+      "is_candidate": false
+    },
+    {
+      "symbol": "TAMOR",
+      "name": "Sanima Middle Tamor Hydropower Limited",
+      "sector": "Hydropower",
+      "close": 602.0,
+      "change_pct": -0.48,
+      "volume": 87906.0,
+      "transactions": 286.0,
+      "turnover": 52756266.2,
+      "ranks": {
+        "turnover": 5
+      },
+      "categories": [
+        "turnover"
+      ],
+      "screener_rank": 1,
+      "score": 8,
+      "is_candidate": true
+    },
+    {
+      "symbol": "KBL",
+      "name": "Kumari Bank Limited",
+      "sector": "Commercial Bank",
+      "close": 234.5,
+      "change_pct": 0.13,
+      "volume": 155309.0,
+      "transactions": 242.0,
+      "turnover": 36424465.0,
+      "ranks": {
+        "volume": 5
+      },
+      "categories": [
+        "volume"
+      ],
+      "screener_rank": 33,
+      "score": 4,
+      "is_candidate": false
+    },
+    {
+      "symbol": "SAHAS",
+      "name": "Sahas Urja Limited",
+      "sector": "Hydropower",
+      "close": 753.0,
+      "change_pct": 0.84,
+      "volume": 70242.0,
+      "transactions": 352.0,
+      "turnover": 52723433.7,
+      "ranks": {
+        "turnover": 6
+      },
+      "categories": [
         "turnover"
       ],
       "screener_rank": 6,
@@ -224,92 +237,73 @@
       "is_candidate": true
     },
     {
-      "symbol": "RSML",
-      "name": "Reliance Spinning Mills Limited",
-      "sector": "Manufacturing and Processing",
-      "close": 2726.0,
-      "change_pct": 0.74,
-      "volume": 44621.0,
-      "transactions": 362.0,
-      "turnover": 120806671.6,
+      "symbol": "NMB",
+      "name": "NMB Bank Limited",
+      "sector": "Commercial Bank",
+      "close": 282.4,
+      "change_pct": -0.21,
+      "volume": 150205.0,
+      "transactions": 182.0,
+      "turnover": 42432626.9,
       "ranks": {
-        "turnover": 3
+        "volume": 6
       },
       "categories": [
-        "turnover"
+        "volume"
       ],
-      "screener_rank": 160,
-      "score": 0,
+      "screener_rank": 10,
+      "score": 7,
       "is_candidate": false
     },
     {
-      "symbol": "CORBL",
-      "name": "Corporate Development Bank Limited",
-      "sector": "Development Bank",
-      "close": 674.0,
-      "change_pct": 8.73,
-      "volume": 72981.0,
-      "transactions": 758.0,
-      "turnover": 47465744.3,
+      "symbol": "HATHY",
+      "name": "Hathway Investment Nepal Limited",
+      "sector": "Investment",
+      "close": 410.0,
+      "change_pct": -0.17,
+      "volume": 99695.0,
+      "transactions": 405.0,
+      "turnover": 40895253.8,
       "ranks": {
-        "transactions": 3
+        "transactions": 6
       },
       "categories": [
         "transactions"
       ],
-      "screener_rank": 56,
-      "score": 4,
+      "screener_rank": 153,
+      "score": 1,
       "is_candidate": false
     },
     {
-      "symbol": "SGHL",
-      "name": "Sanigad Hydro Limited",
-      "sector": "Hydropower",
-      "close": 442.8,
-      "change_pct": -0.11,
-      "volume": 53281.0,
-      "transactions": 507.0,
-      "turnover": 23392178.5,
+      "symbol": "MBL",
+      "name": "Machhapuchchhre Bank Limited",
+      "sector": "Commercial Bank",
+      "close": 278.9,
+      "change_pct": -0.43,
+      "volume": 134775.0,
+      "transactions": 134.0,
+      "turnover": 37482174.1,
       "ranks": {
-        "transactions": 5
+        "volume": 8
       },
       "categories": [
-        "transactions"
+        "volume"
       ],
-      "screener_rank": 172,
-      "score": 0,
-      "is_candidate": false
-    },
-    {
-      "symbol": "MAKAR",
-      "name": "Makar Jitumaya Suri Hydropower Company Limited",
-      "sector": "Hydropower",
-      "close": 457.0,
-      "change_pct": 0.73,
-      "volume": 109268.0,
-      "transactions": 450.0,
-      "turnover": 49706547.6,
-      "ranks": {
-        "transactions": 8
-      },
-      "categories": [
-        "transactions"
-      ],
-      "screener_rank": 23,
-      "score": 6,
-      "is_candidate": false
+      "screener_rank": 5,
+      "score": 8,
+      "is_candidate": true
     },
     {
       "symbol": "SOHL",
       "name": "Solu Hydropower Limited",
       "sector": "Hydropower",
-      "close": 592.2,
-      "change_pct": -0.94,
-      "volume": 46953.0,
-      "transactions": 439.0,
-      "turnover": 27903589.9,
+      "close": 588.7,
+      "change_pct": -0.59,
+      "volume": 28442.0,
+      "transactions": 367.0,
+      "turnover": 16804660.4,
       "ranks": {
-        "transactions": 9
+        "transactions": 8
       },
       "categories": [
         "transactions"
@@ -319,42 +313,99 @@
       "is_candidate": false
     },
     {
-      "symbol": "NMB",
-      "name": "NMB Bank Limited",
+      "symbol": "NRN",
+      "name": "NRN Infrastructure and Development Limited",
+      "sector": "Investment",
+      "close": 1363.0,
+      "change_pct": -0.15,
+      "volume": 35042.0,
+      "transactions": 160.0,
+      "turnover": 47986813.4,
+      "ranks": {
+        "turnover": 9
+      },
+      "categories": [
+        "turnover"
+      ],
+      "screener_rank": 130,
+      "score": 1,
+      "is_candidate": false
+    },
+    {
+      "symbol": "GHL",
+      "name": "Ghalemdi Hydro Limited",
+      "sector": "Hydropower",
+      "close": 307.2,
+      "change_pct": 0.39,
+      "volume": 134458.0,
+      "transactions": 226.0,
+      "turnover": 41342093.6,
+      "ranks": {
+        "volume": 9
+      },
+      "categories": [
+        "volume"
+      ],
+      "screener_rank": 51,
+      "score": 3,
+      "is_candidate": false
+    },
+    {
+      "symbol": "GVL",
+      "name": "Green Ventures Limited",
+      "sector": "Hydropower",
+      "close": 432.0,
+      "change_pct": -1.59,
+      "volume": 55505.0,
+      "transactions": 359.0,
+      "turnover": 24013211.2,
+      "ranks": {
+        "transactions": 9
+      },
+      "categories": [
+        "transactions"
+      ],
+      "screener_rank": 167,
+      "score": 0,
+      "is_candidate": false
+    },
+    {
+      "symbol": "PCBL",
+      "name": "Prime Commercial Bank Limited",
       "sector": "Commercial Bank",
-      "close": 283.0,
-      "change_pct": 1.32,
-      "volume": 153394.0,
-      "transactions": 248.0,
-      "turnover": 43260978.3,
+      "close": 271.3,
+      "change_pct": -0.62,
+      "volume": 130318.0,
+      "transactions": 255.0,
+      "turnover": 35289132.0,
       "ranks": {
         "volume": 10
       },
       "categories": [
         "volume"
       ],
-      "screener_rank": 11,
-      "score": 7,
+      "screener_rank": 52,
+      "score": 3,
       "is_candidate": false
     },
     {
-      "symbol": "HRL",
-      "name": "Himalayan Reinsurance Limited",
-      "sector": "Others",
-      "close": 420.3,
-      "change_pct": 0.91,
-      "volume": 49004.0,
-      "transactions": 423.0,
-      "turnover": 20575107.4,
+      "symbol": "BHCL",
+      "name": "Bikash Hydropower Company Limited",
+      "sector": "Hydropower",
+      "close": 588.8,
+      "change_pct": 0.65,
+      "volume": 55443.0,
+      "transactions": 353.0,
+      "turnover": 32354102.0,
       "ranks": {
         "transactions": 10
       },
       "categories": [
         "transactions"
       ],
-      "screener_rank": 259,
-      "score": 0,
-      "is_candidate": false
+      "screener_rank": 8,
+      "score": 8,
+      "is_candidate": true
     }
   ]
 }
