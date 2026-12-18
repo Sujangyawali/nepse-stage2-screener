@@ -1,11 +1,130 @@
 {
-  "as_of_trading_date": "2026-12-17",
+  "as_of_trading_date": "2026-12-18",
   "min_score": 7,
   "counts": {
     "breakout": 0,
     "breakout_low_volume": 0,
-    "ready": 0,
+    "ready": 4,
     "forming": 0
   },
-  "stocks": []
+  "stocks": [
+    {
+      "symbol": "LSL",
+      "name": "Laxmi Sunrise Bank Limited",
+      "sector": "Commercial Bank",
+      "close": 278.9,
+      "change_pct": -0.39,
+      "status": "ready",
+      "breakout_type": null,
+      "pivot": 284.0,
+      "dist_to_pivot_pct": 1.83,
+      "stop": 265.0,
+      "risk_pct": 6.7,
+      "breakout_volume_ratio": 0.33,
+      "base_length": 15,
+      "base_depth_pct": 9.6,
+      "contractions_pct": [
+        9.6,
+        6.7
+      ],
+      "t_count": 2,
+      "is_vcp": true,
+      "tightness_pct": 6.8,
+      "volume_dry_up_ratio": 0.57,
+      "screener_rank": 2,
+      "score": 8,
+      "is_candidate": true,
+      "missing_criteria": []
+    },
+    {
+      "symbol": "NBL",
+      "name": "Nepal Bank Limited",
+      "sector": "Commercial Bank",
+      "close": 315.2,
+      "change_pct": 0.1,
+      "status": "ready",
+      "breakout_type": null,
+      "pivot": 324.0,
+      "dist_to_pivot_pct": 2.79,
+      "stop": 308.0,
+      "risk_pct": 4.9,
+      "breakout_volume_ratio": 0.52,
+      "base_length": 15,
+      "base_depth_pct": 7.7,
+      "contractions_pct": [
+        7.7,
+        4.9
+      ],
+      "t_count": 2,
+      "is_vcp": true,
+      "tightness_pct": 3.5,
+      "volume_dry_up_ratio": 0.68,
+      "screener_rank": 3,
+      "score": 8,
+      "is_candidate": true,
+      "missing_criteria": []
+    },
+    {
+      "symbol": "CZBIL",
+      "name": "Citizens Bank International Limited",
+      "sector": "Commercial Bank",
+      "close": 224.5,
+      "change_pct": 0.22,
+      "status": "ready",
+      "breakout_type": null,
+      "pivot": 228.7,
+      "dist_to_pivot_pct": 1.87,
+      "stop": 213.0,
+      "risk_pct": 6.9,
+      "breakout_volume_ratio": 0.2,
+      "base_length": 15,
+      "base_depth_pct": 11.5,
+      "contractions_pct": [
+        11.5,
+        6.1,
+        6.6,
+        6.9
+      ],
+      "t_count": 4,
+      "is_vcp": true,
+      "tightness_pct": 7.9,
+      "volume_dry_up_ratio": 0.5,
+      "screener_rank": 11,
+      "score": 7,
+      "is_candidate": false,
+      "missing_criteria": [
+        "above_52w_low_25pct"
+      ]
+    },
+    {
+      "symbol": "NMB",
+      "name": "NMB Bank Limited",
+      "sector": "Commercial Bank",
+      "close": 282.7,
+      "change_pct": 0.11,
+      "status": "ready",
+      "breakout_type": null,
+      "pivot": 290.0,
+      "dist_to_pivot_pct": 2.58,
+      "stop": 276.0,
+      "risk_pct": 4.8,
+      "breakout_volume_ratio": 0.29,
+      "base_length": 15,
+      "base_depth_pct": 8.8,
+      "contractions_pct": [
+        8.8,
+        4.8
+      ],
+      "t_count": 2,
+      "is_vcp": true,
+      "tightness_pct": 8.1,
+      "volume_dry_up_ratio": 0.74,
+      "screener_rank": 9,
+      "score": 7,
+      "is_candidate": false,
+      "missing_criteria": [
+        "above_52w_low_25pct"
+      ]
+    }
+  ]
 }
