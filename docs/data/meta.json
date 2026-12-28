@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-23T22:58:38.577952+05:45",
-  "as_of_trading_date": "2026-12-23",
+  "generated_at": "2026-12-29T02:32:37.220346+05:45",
+  "as_of_trading_date": "2026-12-28",
   "universe_size": 276,
-  "candidates_count": 8,
+  "candidates_count": 12,
   "chart_symbols": [
     "ADBL",
+    "BFC",
     "BHCL",
     "CZBIL",
+    "EBL",
     "GBIME",
-    "GHL",
     "HATHY",
     "HBL",
-    "JFL",
+    "HRL",
     "KBL",
     "LSL",
     "MBL",
@@ -24,11 +25,7 @@
     "SAHAS",
     "SANIMA",
     "SBL",
-    "SGHC",
-    "SINDU",
-    "TAMOR",
-    "TRH",
-    "UNHPL",
-    "USHEC"
+    "STC",
+    "TRH"
   ]
 }
