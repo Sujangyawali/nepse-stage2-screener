@@ -6,6 +6,8 @@ TIMEZONE = ZoneInfo("Asia/Kathmandu")
 TODAY_PRICE_URL = "https://www.sharesansar.com/today-share-price"
 COMPANY_PAGE_URL = "https://www.sharesansar.com/company/{slug}"
 HISTORY_URL = "https://www.sharesansar.com/company-chart/history"
+DIVIDEND_URL = "https://www.sharesansar.com/company-dividend"
+RIGHT_SHARE_URL = "https://www.sharesansar.com/company-rightshare"
 
 # The history endpoint requires `countback` — without it the server returns no_data
 # regardless of the from/to range. `from`/`to` are still sent for spec-compliance but
@@ -14,6 +16,7 @@ HISTORY_URL = "https://www.sharesansar.com/company-chart/history"
 HISTORY_COUNTBACK = 5000
 
 REQUEST_TIMEOUT = 20
+MAX_PARALLEL_REQUESTS = 4
 REQUEST_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -26,6 +29,7 @@ DATA_DIR = REPO_ROOT / "data"
 HISTORY_DIR = DATA_DIR / "history"
 META_DIR = DATA_DIR / "meta"
 SYMBOLS_META_PATH = META_DIR / "symbols.json"
+CORPORATE_ACTIONS_PATH = META_DIR / "corporate_actions.json"
 LAST_RUN_PATH = META_DIR / "last_run.json"
 DOCS_DATA_DIR = REPO_ROOT / "docs" / "data"
 

@@ -97,6 +97,8 @@ Everything is free at this scale and requires no credentials to operate.
 | `screener/indicators.py` | `adaptive_ma()` (NepseAlpha-compatible AMA), `is_trending_up()`, `week52_high_low()` |
 | `screener/trend_template.py` | `evaluate(df)` — the 8-criterion scorecard over AMA 20/50/150/200 |
 | `screener/universe.py` | Cross-sectional Relative Strength percentile ranking (price-return based) |
+| `scraper/corporate_actions.py` | Bonus/rights events per symbol (`data/meta/corporate_actions.json`). Run as a module to reload them all |
+| `screener/adjust.py` | Back-adjusts raw history for those events when the screener loads it |
 | `screener/build_output.py` | Orchestrates a full run: loads history, evaluates every symbol, writes `docs/data/*.json`, prunes stale history files |
 | `scripts/run_daily.py` | Single entrypoint for CI and local dev: scrape → filter to equities → store → screen → publish. Distinguishes "no new session" (clean no-op) from real failure (non-zero exit) |
 | `docs/index.html` + `assets/js/app.js` | Dashboard: sortable Screener / Setups / Market Activity tables. Clicking a row whose symbol is in `meta.json`'s `chart_symbols` opens an inline chart quick-view under it (others link to the stock page) |
@@ -126,11 +128,12 @@ sequenceDiagram
     else new session
         Runner->>Runner: parse + normalize all rows
         Runner->>FS: filter to is_equity==true (data/meta/symbols.json)
+        Runner->>SS: fill any missed sessions (chart feed), look up new bonus/rights events
         loop each of ~276 equities
             Runner->>FS: upsert_rows(symbol) → data/history/SYMBOL.csv
         end
         Runner->>Runner: screener.build_output.run()
-        Note over Runner: evaluate() x 276 symbols<br/>+ RS ranking -> candidates.json, meta.json,<br/>history/SYMBOL.json (candidates + top 20)
+        Note over Runner: evaluate() x 276 symbols<br/>+ RS ranking -> candidates.json, meta.json,<br/>history/SYMBOL.json (every equity)
         Runner->>FS: write data/meta/last_run.json
         Runner-->>Cron: exit 0
         Cron->>Git: git add + commit + push (github-actions[bot])
@@ -187,12 +190,20 @@ Each stock entry: `symbol, name, sector, close, ma20, ma50, ma150, ma200, week52
 pct_above_52w_low, pct_from_52w_high, rs_percentile, criteria{8 booleans}, score, is_candidate,
 history_days_available, data_quality{sufficient_history, possible_corporate_action_gap}`.
 
-### 5.4 `docs/data/history/<SYMBOL>.json` (candidates + top 20 by score, ~300 sessions)
+### 5.3b `data/meta/corporate_actions.json`
+
+`{symbol: [event]}`. Official events: `ex_date, bonus, right, right_price, source: "sharesansar"`
+(bonus/right are new shares per existing share). Fallback events: `ex_date, after, factor,
+source: "prev_close"`, used when the official tables don't reproduce the exchange's adjusted
+previous close. Only events already in effect are stored.
+
+### 5.4 `docs/data/history/<SYMBOL>.json` (every equity, ~300 sessions)
 
 One entry per date: `date, open, high, low, close, volume, ama20, ama50, ama150, ama200` (rounded to 4 dp). AMAs are computed on the
-full history before trimming to the display window (the AMA is recursive). Published for every
-candidate, the top `CHART_TOP_N = 20` stocks by score/RS, and every market-activity stock;
-files for symbols that no longer qualify are deleted on each run.
+full history before trimming to the display window (the AMA is recursive). Prices are
+bonus/rights-adjusted, and `adjustments` lists each ex-date in the window with a label.
+Published for every equity, one session per line to keep files and daily diffs small;
+files for symbols that left the universe are deleted on each run.
 
 ### 5.5 `docs/data/market_activity.json` (dashboard "Market Activity" tab)
 
@@ -240,9 +251,7 @@ ama    = ama[1] + alpha * (close - ama[1])              # NaN result -> reset to
 ```
 
 Verified 2026-11-27 against NepseAlpha's 1D HDL chart (2026-11-26 candle): on NepseAlpha's
-own price series all four periods match to 0.01; on our (unadjusted) sharesansar history
-20/50 match to 0.01 and 150/200 are within 0.2% — the residual is HDL's 20% bonus, which
-NepseAlpha back-adjusts and we don't (see §8). Locked in by
+own price series, and on our bonus/rights-adjusted history, all four periods match to 0.01. Locked in by
 `tests/test_indicators.py::test_adaptive_ma_matches_nepsealpha_chart_for_hdl`.
 
 Quirk worth knowing: during an IPO-style run of identical daily circuit moves, sigma → 0,
@@ -273,11 +282,11 @@ All thresholds are module constants. They're rules of thumb, not backtested para
   close × volume. A stock below it keeps its score but is not a candidate (`is_candidate`
   requires `data_quality.liquid`) and is excluded from setups.
 - **Market direction** (`screener/market.py`, `candidates.json["market"]`): an equal-weight
-  index of the universe (mean daily log return; moves > 18% excluded as unadjusted
+  index of the universe (mean daily log return; moves > 18% excluded as unexplained
   corporate actions) vs. its 50-session **simple** average. Uptrend = above a rising
   average, Correction = below a falling one, Caution otherwise. The adaptive MA is not used
   here: % of stocks above AMA 200 swung 4% → 73% within two weeks — too fast for a regime
-  filter. Also reports new 52-week highs/lows (unadjusted bonus cliffs can inflate lows).
+  filter. Also reports new 52-week highs/lows.
 - **New / Dropped** (`candidates.json["changes"]`): the full screen is re-run on histories
   truncated to the previous session; `is_new_candidate` marks fresh entries, `dropped`
   lists former candidates with the rules they now fail.
@@ -294,8 +303,16 @@ Currently 276 of 338 total scraped symbols are equities.
   Sun–Thu to a Mon–Fri trading week (July 2026) needed no recalibration, and history
   spanning both weeks mixes cleanly.
 - "52 weeks" = trailing 235 sessions (not 252) to approximate a NEPSE year.
-- `possible_corporate_action_gap`: flags (doesn't correct) a single-session move >18%,
-  the practical fingerprint of an unadjusted bonus/rights ex-date gap.
+- **Bonus/rights adjustment** (`screener/adjust.py`): prices before an ex-date are multiplied
+  by `(prev + right_price × right) / (1 + bonus + right) / prev`, NEPSE's own formula for the
+  adjusted previous close; volume is divided by it so close × volume is unchanged. Raw CSVs
+  are never modified. New events are detected daily when the page's "Prev. Close" differs
+  from our last stored close by more than 0.5%.
+- **Missed sessions** (`fetch_backfill.find_missed_sessions`): each run compares the last 30
+  sessions of a few liquid symbols' chart feed with our history and fills any hole. Existing
+  rows are never overwritten.
+- `possible_corporate_action_gap`: flags a single-session move >18% that remains after
+  adjustment, i.e. one no known event explains.
 
 ---
 
@@ -305,6 +322,7 @@ Currently 276 of 338 total scraped symbols are equities.
 |---|---|---|
 | `GET /today-share-price` | Daily OHLCV for all ~338 instruments | Server-rendered HTML table, no JS needed |
 | `GET /company/<symbol_lower>` | Sector classification | Hidden `<div id="sector">`; also has `#companyid` |
+| `POST /company-dividend`, `POST /company-rightshare` | Bonus and rights events | DataTables endpoints; need the CSRF token and company id, both on any company page. Ex-date is `bookclose_date` / `final_date` |
 | `GET /company-chart/history?symbol=X&resolution=D&from=0&to=<now>&countback=5000` | Historical daily bars | TradingView UDF-compatible feed. **`countback` is mandatory** — omitting it silently returns `{"s":"no_data"}` regardless of `from`/`to`. Server ignores `from` and just returns everything it has (~320 sessions, back to ~2025-02-27) |
 
 **This is the single biggest architectural risk in the whole system** (see [§9.1](#91-scraper-breakage-is-the-1-risk)):
@@ -317,9 +335,8 @@ add auth, or rate-limit at any time with zero notice.
 
 1. **Historical depth is capped at ~320 sessions** (sharesansar's own data starts
    ~2025-02-27). Enough for the 200-session MA requirement, but no multi-year backtesting.
-2. **No corporate-action price adjustment.** Bonus/rights issuances cause real, mechanical
-   price cliffs that are indistinguishable from a crash in the raw series. Only flagged,
-   never corrected.
+2. **Price adjustment covers bonus and rights only.** Cash dividends are not adjusted for
+   (NEPSE doesn't either), and it depends on sharesansar's event tables being right.
 3. **Relative Strength is universe-relative, not index-relative** — there's no reliable
    scrapeable NEPSE index history yet, so RS ranks each stock against every other scraped
    equity instead of against the NEPSE index.
@@ -327,9 +344,8 @@ add auth, or rate-limit at any time with zero notice.
    `data/meta/symbols.json` until `backfill.yml` is manually re-run with
    `refresh_sectors=true` — until then they're silently excluded from screening (a safe
    default, but silent).
-5. **AMA matches NepseAlpha only as well as the underlying prices match.** NepseAlpha
-   back-adjusts history for bonus/rights issues; we don't (limitation 2), so for stocks with
-   a corporate action inside the lookback, AMA 150/200 can differ slightly from the chart.
+5. **AMA matches NepseAlpha only as well as the underlying prices match.** A bonus or rights
+   event missing from sharesansar's tables would shift AMA 150/200.
 6. **Not investment advice.** Mechanical screener over incomplete, scraped, unaudited data.
 
 ---
@@ -460,7 +476,7 @@ python -m scripts.run_daily
 
 # Force-regenerate docs/data from whatever's already in data/history/, ignoring the
 # "already processed this session" gate (useful after a code change with no new trading day)
-python -m screener.build_output --all-history
+python -m screener.build_output
 
 # Preview the dashboard exactly as GitHub Pages would serve it
 python -m http.server 8000 -d docs      # NOT file:// — fetch() needs a real origin
@@ -471,7 +487,10 @@ pytest tests/ -v
 # Inspect one symbol's raw history for anomalies (gaps, corporate-action spikes)
 python -c "from scraper.storage import load_history; print(load_history('NABIL').tail(20))"
 
-# Re-fetch one symbol's full history (e.g. after suspecting a bad row)
+# Reload bonus/rights events (all symbols, or the ones named)
+python -m scraper.corporate_actions SAHAS
+
+# Add any sessions missing from one symbol's history (delete a bad row first to replace it)
 python -m scraper.fetch_backfill NABIL
 
 # Refresh sector classification (after a suspected new IPO)

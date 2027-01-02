@@ -1,0 +1,8457 @@
+{
+ "ACLBSL": [
+  {
+   "bonus": 0.0885,
+   "ex_date": "2021-03-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.21,
+   "ex_date": "2022-03-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ADBL": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2015-04-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-04-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-09-26",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-03-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2018-01-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2019-02-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2019-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.02,
+   "ex_date": "2023-03-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2024-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0325,
+   "ex_date": "2025-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "AHPC": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2012-10-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2013-08-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2014-02-13",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2014-08-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2016-08-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-08-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2019-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-12-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2021-03-22",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-09-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2023-02-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-01-29",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2024-10-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-09-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "AKJCL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-07-16",
+   "right": 1.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "AKPL": [
+  {
+   "bonus": 0.0571,
+   "ex_date": "2020-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.17,
+   "ex_date": "2021-08-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2022-11-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-07-10",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ALBSL": [
+  {
+   "bonus": 0.12,
+   "ex_date": "2019-10-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2020-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2021-10-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.142857,
+   "ex_date": "2023-03-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-11-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2025-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ALICL": [
+  {
+   "bonus": 0.27,
+   "ex_date": "2012-06-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0829,
+   "ex_date": "2013-01-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2014-03-11",
+   "right": 0.05,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.285,
+   "ex_date": "2015-05-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-03-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-22",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2018-05-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-03-06",
+   "right": 0.6,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2022-01-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.145,
+   "ex_date": "2022-09-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.085,
+   "ex_date": "2023-04-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0775,
+   "ex_date": "2024-02-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-05-30",
+   "right": 0.42,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.051,
+   "ex_date": "2025-07-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-02-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ANLB": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2026-04-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2026-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "API": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2016-08-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2018-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2018-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-03-14",
+   "right": 0.47619048,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2020-11-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2021-05-12",
+   "right": 0.2938,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.105,
+   "ex_date": "2021-09-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-03-28",
+   "right": 0.3936,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.075,
+   "ex_date": "2023-02-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-07-07",
+   "right": 0.4,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2024-10-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-11-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BARUN": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2017-10-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-07-18",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-06-05",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2025-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-10-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BFC": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2012-02-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-08-10",
+   "right": 1.3,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BGWT": [
+  {
+   "bonus": 0.04,
+   "ex_date": "2024-09-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2025-10-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2026-12-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BHCL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-10-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BHDC": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2022-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2024-11-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-01-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-10-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BHL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-11-06",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BNHC": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2026-02-13",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "BPCL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2014-02-05",
+   "right": 0.66666667,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2016-12-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2023-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CBBL": [
+  {
+   "bonus": 0.25,
+   "ex_date": "2012-11-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3323,
+   "ex_date": "2013-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.35,
+   "ex_date": "2014-11-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-07-15",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2015-12-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2016-12-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1989,
+   "ex_date": "2017-10-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18,
+   "ex_date": "2019-04-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2711,
+   "ex_date": "2019-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.27,
+   "ex_date": "2021-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2023-03-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2024-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2024-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.125,
+   "ex_date": "2025-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.119631,
+   "ex_date": "2026-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CFCL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2014-07-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.33,
+   "ex_date": "2016-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.225,
+   "ex_date": "2016-04-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-12-19",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0877,
+   "ex_date": "2018-10-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2021-01-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.077,
+   "ex_date": "2022-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CGH": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CHCL": [
+  {
+   "bonus": 0.4,
+   "ex_date": "2011-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2012-09-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2013-09-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2014-09-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2015-12-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2016-12-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2017-10-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2019-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2019-11-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2020-12-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.075,
+   "ex_date": "2021-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.075,
+   "ex_date": "2022-12-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2026-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2027-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CHDC": [
+  {
+   "bonus": 0.11,
+   "ex_date": "2024-05-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.11,
+   "ex_date": "2024-09-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CHL": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2019-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2021-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-01-05",
+   "right": 0.3,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-05-16",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CIT": [
+  {
+   "bonus": 0.35,
+   "ex_date": "2012-07-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3889,
+   "ex_date": "2013-06-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.5,
+   "ex_date": "2014-07-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.35,
+   "ex_date": "2016-02-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2185,
+   "ex_date": "2017-08-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2018-04-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2206,
+   "ex_date": "2018-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2019-09-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2020-06-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2020-12-29",
+   "right": 0.8284,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2021-06-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2022-08-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2023-07-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2024-07-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2025-01-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CITY": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-08-12",
+   "right": 0.8,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CLI": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2024-01-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.269841,
+   "ex_date": "2025-03-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CORBL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-01-10",
+   "right": 1.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2023-02-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CYCL": [
+  {
+   "bonus": 0.3,
+   "ex_date": "2023-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "CZBIL": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2011-09-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2014-09-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-09-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-06-06",
+   "right": 0.55,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.158,
+   "ex_date": "2016-09-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-03-09",
+   "right": 0.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2017-08-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03628,
+   "ex_date": "2019-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2019-09-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2020-11-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12913,
+   "ex_date": "2021-10-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2024-10-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-11-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.038,
+   "ex_date": "2026-10-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "DDBL": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2013-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.35,
+   "ex_date": "2014-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.5,
+   "ex_date": "2015-12-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.35,
+   "ex_date": "2017-02-13",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2017-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-01-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2020-01-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2021-03-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-09-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-03-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-03-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2025-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "DORDI": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-02-27",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "EBL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2011-10-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2012-10-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2013-09-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2014-09-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2015-12-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.7,
+   "ex_date": "2016-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-06-21",
+   "right": 0.33333333,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.33,
+   "ex_date": "2017-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2019-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2021-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2022-11-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-10-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-09-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2025-10-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-09-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "EDBL": [
+  {
+   "bonus": 0.25,
+   "ex_date": "2012-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.5,
+   "ex_date": "2013-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.35,
+   "ex_date": "2014-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-01-11",
+   "right": 0.25925,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.26,
+   "ex_date": "2016-03-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2017-03-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-09-06",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3012,
+   "ex_date": "2017-11-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.171,
+   "ex_date": "2020-03-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2021-09-17",
+   "right": 0.3,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.085,
+   "ex_date": "2022-07-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "FMDBL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-02-12",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2015-11-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-09-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-04-12",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2017-09-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-23",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.17,
+   "ex_date": "2019-10-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2020-11-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-11-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2023-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.075,
+   "ex_date": "2023-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2024-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "FOWAD": [
+  {
+   "bonus": 0.5,
+   "ex_date": "2018-03-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2018-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.325,
+   "ex_date": "2019-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2021-02-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.35,
+   "ex_date": "2021-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2023-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.133,
+   "ex_date": "2024-11-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GBBL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2012-10-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2013-09-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2013-10-06",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2014-11-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-02-12",
+   "right": 0.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-02-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-04-12",
+   "right": 0.7,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2017-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-09-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1615,
+   "ex_date": "2019-11-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.135,
+   "ex_date": "2021-01-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2022-03-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2022-12-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2024-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2025-11-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-09-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GBIME": [
+  {
+   "bonus": 0.03,
+   "ex_date": "2012-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2013-12-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.21,
+   "ex_date": "2014-09-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.23,
+   "ex_date": "2015-10-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2017-03-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-10-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2018-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1275,
+   "ex_date": "2019-11-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-11-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2022-11-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.01,
+   "ex_date": "2023-11-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.055,
+   "ex_date": "2024-11-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2026-09-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GBLBS": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-04-12",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GCIL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2024-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-12-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GFCL": [
+  {
+   "bonus": 0.035,
+   "ex_date": "2012-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0628,
+   "ex_date": "2014-12-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2016-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2016-09-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-06-16",
+   "right": 0.6,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1019,
+   "ex_date": "2017-12-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.084,
+   "ex_date": "2021-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.091,
+   "ex_date": "2021-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GHL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-10-20",
+   "right": 2.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GILB": [
+  {
+   "bonus": 0.13,
+   "ex_date": "2015-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-06-30",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-09-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2018-11-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-07-17",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.175,
+   "ex_date": "2019-11-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2747,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.28,
+   "ex_date": "2021-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2023-02-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2026-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GLBSL": [
+  {
+   "bonus": 0.0761,
+   "ex_date": "2019-11-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.169064,
+   "ex_date": "2021-10-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2023-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-10-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2025-10-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2026-10-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GMFBS": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2019-12-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2021-02-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2021-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GMFIL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2011-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2012-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2013-12-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2375,
+   "ex_date": "2014-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2015-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-09-04",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2016-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-10-13",
+   "right": 0.4,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.158,
+   "ex_date": "2018-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2021-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2022-01-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.065,
+   "ex_date": "2023-02-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GRDBL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-01",
+   "right": 4.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.038,
+   "ex_date": "2021-03-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.038,
+   "ex_date": "2024-03-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0575,
+   "ex_date": "2025-03-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.080396,
+   "ex_date": "2026-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GUFL": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2015-05-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-05-03",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "GVL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2026-12-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HATHY": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-10-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2025-08-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.076,
+   "ex_date": "2027-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HBL": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2011-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2012-12-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2014-03-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2014-11-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.35,
+   "ex_date": "2015-12-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-10-26",
+   "right": 0.14285714,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2016-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2017-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2018-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2020-01-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2020-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2138,
+   "ex_date": "2021-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2023-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HDHPC": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-05-10",
+   "right": 0.75,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HDL": [
+  {
+   "bonus": 0.5,
+   "ex_date": "2019-12-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.5,
+   "ex_date": "2021-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.75,
+   "ex_date": "2021-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.6,
+   "ex_date": "2023-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2025-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2025-11-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HEI": [
+  {
+   "bonus": 0.0275,
+   "ex_date": "2023-03-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0863,
+   "ex_date": "2024-01-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HIDCL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2021-06-11",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2021-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2022-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.015,
+   "ex_date": "2025-12-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HLBSL": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2017-02-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.045,
+   "ex_date": "2017-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2019-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-06-29",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.035,
+   "ex_date": "2021-03-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2021-10-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.11,
+   "ex_date": "2023-02-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0665,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HLI": [
+  {
+   "bonus": 0.14,
+   "ex_date": "2025-02-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HPPL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2026-03-24",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HRL": [
+  {
+   "bonus": 0.04,
+   "ex_date": "2024-02-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.045,
+   "ex_date": "2025-05-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "HURJA": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-07-04",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ICFC": [
+  {
+   "bonus": 0.08,
+   "ex_date": "2011-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2013-09-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2014-11-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-10-29",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.105,
+   "ex_date": "2016-03-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.17,
+   "ex_date": "2016-09-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-10-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2019-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.105,
+   "ex_date": "2021-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2023-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ILBS": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2021-01-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.277,
+   "ex_date": "2021-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2023-02-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ILI": [
+  {
+   "bonus": 0.25,
+   "ex_date": "2024-05-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "JBBL": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2014-07-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2015-04-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2015-10-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.117,
+   "ex_date": "2016-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-04-27",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1275,
+   "ex_date": "2020-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-01-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.11,
+   "ex_date": "2021-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2023-02-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "JBLB": [
+  {
+   "bonus": 0.7,
+   "ex_date": "2022-03-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14285,
+   "ex_date": "2023-03-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2024-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2024-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2026-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "JFL": [
+  {
+   "bonus": 0.5,
+   "ex_date": "2012-12-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.7,
+   "ex_date": "2014-11-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2015-10-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2016-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18,
+   "ex_date": "2018-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2018-10-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2019-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2022-02-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "JOSHI": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-06-22",
+   "right": 0.65,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "JSLBB": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2016-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2018-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-06-17",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2019-07-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2020-03-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.494,
+   "ex_date": "2021-05-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2022-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-03-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "KBL": [
+  {
+   "bonus": 0.08,
+   "ex_date": "2012-01-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2014-04-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.33,
+   "ex_date": "2014-10-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.11,
+   "ex_date": "2016-01-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.21,
+   "ex_date": "2017-03-03",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-04-23",
+   "right": 0.2,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2125,
+   "ex_date": "2019-04-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-09-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1085,
+   "ex_date": "2020-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2021-10-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "KBSH": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18,
+   "ex_date": "2026-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "KDL": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.085,
+   "ex_date": "2026-09-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "KKHC": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-07-11",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "KMCDB": [
+  {
+   "bonus": 0.65,
+   "ex_date": "2017-04-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2121,
+   "ex_date": "2018-02-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2019-01-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-04-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2022-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2023-03-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2025-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "KPCL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2022-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2025-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "KSBBL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-17",
+   "right": 0.15,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.055,
+   "ex_date": "2018-07-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.015,
+   "ex_date": "2019-06-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.044,
+   "ex_date": "2020-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.185,
+   "ex_date": "2021-10-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0441,
+   "ex_date": "2023-04-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2024-10-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-09-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "LBBL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-05",
+   "right": 0.1,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1707,
+   "ex_date": "2019-08-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-01-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2020-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2021-12-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2022-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2024-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2025-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2027-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "LEC": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-11-06",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "LICN": [
+  {
+   "bonus": 0.62,
+   "ex_date": "2012-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2014-02-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2015-02-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2016-05-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.248,
+   "ex_date": "2017-05-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2019-03-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3446,
+   "ex_date": "2019-07-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-02-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2022-02-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-10-25",
+   "right": 0.8845168,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-06-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "LLBS": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2015-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-09-11",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-11-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2019-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2021-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-11-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-03-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "LSL": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2024-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MAKAR": [
+  {
+   "bonus": 0.13,
+   "ex_date": "2026-12-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MANDU": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-08-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MBL": [
+  {
+   "bonus": 0.12,
+   "ex_date": "2014-11-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-08-17",
+   "right": 0.2,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2016-04-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-10-28",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2075,
+   "ex_date": "2016-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-05-30",
+   "right": 0.12,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2017-11-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2019-09-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0703,
+   "ex_date": "2020-10-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.133,
+   "ex_date": "2021-10-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.133,
+   "ex_date": "2023-09-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2025-09-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2026-09-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MDB": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2012-11-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2013-10-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2014-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2015-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-09-22",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2016-11-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3148,
+   "ex_date": "2017-12-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.17,
+   "ex_date": "2019-02-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18525,
+   "ex_date": "2020-03-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2020-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.133,
+   "ex_date": "2021-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1235,
+   "ex_date": "2022-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2023-12-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095079,
+   "ex_date": "2024-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MEN": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2024-03-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2024-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2025-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2026-10-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MERO": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2016-12-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2017-09-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2018-10-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-02-07",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2019-11-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.169399,
+   "ex_date": "2021-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-11-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-01-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.075,
+   "ex_date": "2025-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MFIL": [
+  {
+   "bonus": 0.114,
+   "ex_date": "2016-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2016-12-24",
+   "right": 1.8,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-02-21",
+   "right": 0.05,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0571,
+   "ex_date": "2018-06-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0175,
+   "ex_date": "2019-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2021-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-10-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MHL": [
+  {
+   "bonus": 0.0475,
+   "ex_date": "2024-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2024-11-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2026-12-29",
+   "right": 0.664,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MKCL": [
+  {
+   "bonus": 0.08,
+   "ex_date": "2025-10-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MKJC": [
+  {
+   "bonus": 0.022211,
+   "ex_date": "2024-03-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MLBBL": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2014-11-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-07-22",
+   "right": 0.5,
+   "right_price": 16974000.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1266,
+   "ex_date": "2016-12-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2017-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-01-15",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1045,
+   "ex_date": "2019-03-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2019-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2021-03-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2022-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-02-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2025-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2026-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MLBL": [
+  {
+   "bonus": 0.08,
+   "ex_date": "2017-04-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2018-09-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2019-11-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.088,
+   "ex_date": "2021-03-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2023-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2024-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.037,
+   "ex_date": "2026-12-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MLBSL": [
+  {
+   "bonus": 0.475,
+   "ex_date": "2021-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.475,
+   "ex_date": "2023-02-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MNBBL": [
+  {
+   "bonus": 0.225,
+   "ex_date": "2012-10-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2013-11-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.38,
+   "ex_date": "2014-11-14",
+   "right": 0.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.31,
+   "ex_date": "2015-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-09-15",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.34,
+   "ex_date": "2016-11-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-08-04",
+   "right": 0.4,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1825,
+   "ex_date": "2018-12-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-08-16",
+   "right": 0.2,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.176,
+   "ex_date": "2019-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1125,
+   "ex_date": "2020-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.17575,
+   "ex_date": "2021-12-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.135,
+   "ex_date": "2023-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0975,
+   "ex_date": "2024-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1353,
+   "ex_date": "2025-10-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MPFL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-03-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2017-06-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-06-26",
+   "right": 8.64469,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2022-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-07-28",
+   "right": 0.35,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MSHL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2025-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2026-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "MSLB": [
+  {
+   "bonus": 0.5,
+   "ex_date": "2017-11-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-11-14",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2018-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2019-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-03-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.26,
+   "ex_date": "2021-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2023-04-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2026-12-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NABBC": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2021-01-13",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2021-12-10",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-08-25",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NABIL": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2012-10-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2013-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2014-11-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2015-12-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2016-09-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2017-09-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2019-02-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2019-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.335,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.336,
+   "ex_date": "2021-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.185,
+   "ex_date": "2023-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-09-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NADEP": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-11-23",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2019-04-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2020-09-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2022-01-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NBL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2013-05-09",
+   "right": 9.5157,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-04-11",
+   "right": 0.2374,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2019-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2020-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2021-12-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.02,
+   "ex_date": "2022-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NESDO": [
+  {
+   "bonus": 0.1425,
+   "ex_date": "2025-03-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NFS": [
+  {
+   "bonus": 0.22,
+   "ex_date": "2012-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2020-10-22",
+   "right": 1.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-05-04",
+   "right": 0.7,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NGPL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-09-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-09-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-07-04",
+   "right": 1.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2023-02-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-12-03",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2025-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NHDL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2021-03-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2021-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2022-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2023-12-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2024-12-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2025-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NHPC": [
+  {
+   "bonus": 0.18525,
+   "ex_date": "2022-02-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-06-16",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NICA": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2014-12-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.39,
+   "ex_date": "2016-01-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-05-13",
+   "right": 0.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.26,
+   "ex_date": "2016-09-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-03-20",
+   "right": 0.15,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-09-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-12-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-09-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2020-11-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.29,
+   "ex_date": "2023-10-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2026-11-27",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NICL": [
+  {
+   "bonus": 0.0737,
+   "ex_date": "2012-05-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2012-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2014-04-30",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2015-10-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2017-09-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-04-06",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0452,
+   "ex_date": "2018-04-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-02-10",
+   "right": 0.65,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.075,
+   "ex_date": "2019-08-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-03-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2021-03-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.11,
+   "ex_date": "2022-05-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2022-12-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-12-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2025-03-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-06-13",
+   "right": 0.34783,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NIFRA": [
+  {
+   "bonus": 0.08,
+   "ex_date": "2021-11-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NIL": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2012-03-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.115,
+   "ex_date": "2013-05-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-02-15",
+   "right": 0.8488,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1271,
+   "ex_date": "2015-09-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-03-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2016-12-29",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-09-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-23",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2019-08-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.155,
+   "ex_date": "2021-07-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2022-03-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-01-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-01-31",
+   "right": 0.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2025-05-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2026-02-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NLG": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2012-06-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2012-06-21",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2014-01-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2015-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2016-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2018-02-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2020-11-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-07-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2022-03-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-03-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.055,
+   "ex_date": "2024-02-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-11-12",
+   "right": 0.6256,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.025,
+   "ex_date": "2025-06-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2026-01-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NLIC": [
+  {
+   "bonus": 0.7,
+   "ex_date": "2013-04-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.7,
+   "ex_date": "2014-05-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.6,
+   "ex_date": "2015-05-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2016-04-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2017-03-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.42,
+   "ex_date": "2018-03-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2019-05-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.31,
+   "ex_date": "2021-01-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2022-03-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-01-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NLICL": [
+  {
+   "bonus": 0.3,
+   "ex_date": "2012-07-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2013-03-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.55,
+   "ex_date": "2014-05-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2015-04-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2016-11-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2017-07-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-07-06",
+   "right": 0.6,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.135,
+   "ex_date": "2019-03-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.025,
+   "ex_date": "2019-10-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-01-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2022-03-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2022-11-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2023-05-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2024-08-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-06-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2026-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NMB": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2014-11-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2016-01-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2016-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2018-08-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.21,
+   "ex_date": "2019-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2020-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.125,
+   "ex_date": "2021-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NMBMF": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-04-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2016-11-03",
+   "right": 1.2,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2017-11-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2018-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-10-27",
+   "right": 1.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2020-03-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2020-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.215,
+   "ex_date": "2021-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-03-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NMFBS": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-12-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2018-12-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.75,
+   "ex_date": "2019-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.21,
+   "ex_date": "2021-02-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2022-01-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-04-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.075,
+   "ex_date": "2024-03-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2026-01-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NRIC": [
+  {
+   "bonus": 0.165,
+   "ex_date": "2021-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2022-09-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2023-06-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2024-05-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NRN": [
+  {
+   "bonus": 0.0285,
+   "ex_date": "2021-01-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2021-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2024-12-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2025-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NTC": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2022-03-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "NUBL": [
+  {
+   "bonus": 0.08,
+   "ex_date": "2011-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0392,
+   "ex_date": "2013-03-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2013-12-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2014-12-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4881,
+   "ex_date": "2015-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2016-11-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.6667,
+   "ex_date": "2017-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2018-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2019-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2021-02-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.295,
+   "ex_date": "2021-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2023-02-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "OHL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2014-09-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-11-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2016-09-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18,
+   "ex_date": "2017-10-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2018-10-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2019-10-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2024-09-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "PCBL": [
+  {
+   "bonus": 0.04,
+   "ex_date": "2012-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2013-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2014-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18,
+   "ex_date": "2015-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-08-04",
+   "right": 0.33333333,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1725,
+   "ex_date": "2017-01-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.27,
+   "ex_date": "2017-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2019-05-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2019-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2021-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2021-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2022-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2026-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "PMLI": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-10-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2025-05-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2026-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "PPL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-06-16",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "PRIN": [
+  {
+   "bonus": 0.12,
+   "ex_date": "2015-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.17,
+   "ex_date": "2016-10-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-03-19",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.192,
+   "ex_date": "2017-10-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-05-28",
+   "right": 0.46,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-01-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-05-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.11,
+   "ex_date": "2022-03-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.067,
+   "ex_date": "2023-02-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2024-04-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.18,
+   "ex_date": "2025-07-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.087,
+   "ex_date": "2026-04-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2026-12-22",
+   "right": 0.43238278,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "PROFL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-07-08",
+   "right": 0.75,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-08-08",
+   "right": 2.81,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2022-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "PRVU": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-10-01",
+   "right": 0.2,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-05",
+   "right": 0.4,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2019-02-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2019-11-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2020-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2021-12-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.065,
+   "ex_date": "2022-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RADHI": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-06-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2019-06-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.365,
+   "ex_date": "2021-06-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-08-28",
+   "right": 1.4752,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2022-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2023-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2024-12-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RBCL": [
+  {
+   "bonus": 1.1427,
+   "ex_date": "2017-04-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RFPL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-08-11",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RHGCL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-05-20",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RIDI": [
+  {
+   "bonus": 0.4,
+   "ex_date": "2023-02-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-02-05",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.02,
+   "ex_date": "2027-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RLFL": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2016-05-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-11-24",
+   "right": 0.45,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2019-05-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-04-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2022-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.065,
+   "ex_date": "2023-07-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RNLI": [
+  {
+   "bonus": 0.16,
+   "ex_date": "2024-01-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2025-06-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RSDC": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2017-03-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-09-01",
+   "right": 2.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2017-11-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-06-05",
+   "right": 0.6,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2019-11-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2020-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-11-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08,
+   "ex_date": "2022-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.086,
+   "ex_date": "2023-11-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2024-12-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "RURU": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-09-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2022-10-13",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2024-10-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SADBL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2015-03-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2085,
+   "ex_date": "2016-02-04",
+   "right": 0.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1607,
+   "ex_date": "2017-05-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-12-13",
+   "right": 0.8,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.025,
+   "ex_date": "2018-06-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2019-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2021-03-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-10-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.08534,
+   "ex_date": "2023-03-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2023-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0365,
+   "ex_date": "2025-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2026-09-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SAHAS": [
+  {
+   "bonus": 0.08,
+   "ex_date": "2024-09-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.21,
+   "ex_date": "2025-11-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2375,
+   "ex_date": "2027-01-01",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SANIMA": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2013-09-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2014-09-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-10-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-06-07",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-09-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-03-31",
+   "right": 0.3,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2017-09-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-09-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2020-11-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.17,
+   "ex_date": "2021-10-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2022-12-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2023-10-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SAPDBL": [
+  {
+   "bonus": 0.06,
+   "ex_date": "2020-03-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SARBTM": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2024-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-11-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2026-12-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SBI": [
+  {
+   "bonus": 0.125,
+   "ex_date": "2011-11-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.125,
+   "ex_date": "2012-09-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.125,
+   "ex_date": "2013-09-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2015-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.27,
+   "ex_date": "2016-01-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.28,
+   "ex_date": "2017-02-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-05-09",
+   "right": 0.4,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1542,
+   "ex_date": "2017-12-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2019-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2019-11-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.035,
+   "ex_date": "2021-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2022-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0375,
+   "ex_date": "2023-12-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.038,
+   "ex_date": "2024-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2025-12-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.034,
+   "ex_date": "2026-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SBL": [
+  {
+   "bonus": 0.03,
+   "ex_date": "2011-12-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2014-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2014-10-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-10-03",
+   "right": 0.25,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.39,
+   "ex_date": "2017-02-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-05-30",
+   "right": 0.3,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-02-05",
+   "right": 0.1,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2018-03-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2018-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-10-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2021-01-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2022-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.125,
+   "ex_date": "2022-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-11-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-10-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SCB": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2012-11-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2013-10-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2014-10-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2016-04-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3333,
+   "ex_date": "2016-12-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 1.0,
+   "ex_date": "2017-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2020-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-11-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.065,
+   "ex_date": "2024-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SGIC": [
+  {
+   "bonus": 0.075,
+   "ex_date": "2025-03-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-05-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SHEL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2024-01-07",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SHINE": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2013-10-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2014-05-11",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2014-11-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.27,
+   "ex_date": "2015-10-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.27,
+   "ex_date": "2016-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2017-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.177,
+   "ex_date": "2018-10-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2020-06-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2020-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1093,
+   "ex_date": "2021-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.133,
+   "ex_date": "2022-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.105,
+   "ex_date": "2023-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2024-12-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.03,
+   "ex_date": "2025-11-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2026-09-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SHIVM": [
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0855,
+   "ex_date": "2025-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.025,
+   "ex_date": "2025-11-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2026-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SHL": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2012-12-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2013-11-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.4,
+   "ex_date": "2014-12-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2015-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2016-12-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2017-11-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-12-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2019-12-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2022-12-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2023-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-11-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2025-11-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2026-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SHPC": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-07-25",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-10-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2020-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-10-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-10-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2024-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SICL": [
+  {
+   "bonus": 0.4,
+   "ex_date": "2013-06-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2014-04-02",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2014-06-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2015-02-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.24,
+   "ex_date": "2016-03-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.6,
+   "ex_date": "2016-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.29,
+   "ex_date": "2017-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2020-02-25",
+   "right": 0.3,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.27769,
+   "ex_date": "2021-03-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2022-02-04",
+   "right": 0.3,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.16,
+   "ex_date": "2023-01-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-02-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2025-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SIFC": [
+  {
+   "bonus": 0.1502,
+   "ex_date": "2011-10-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2013-11-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12,
+   "ex_date": "2014-11-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1161,
+   "ex_date": "2015-09-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.105,
+   "ex_date": "2016-10-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-01-14",
+   "right": 0.83,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2657,
+   "ex_date": "2018-06-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0123,
+   "ex_date": "2018-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0235,
+   "ex_date": "2019-12-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0737,
+   "ex_date": "2020-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.077,
+   "ex_date": "2022-01-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.024,
+   "ex_date": "2023-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.018659,
+   "ex_date": "2025-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SIKLES": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2025-12-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.12706,
+   "ex_date": "2026-12-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SINDU": [
+  {
+   "bonus": 0.075,
+   "ex_date": "2015-01-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.125,
+   "ex_date": "2015-10-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2016-07-22",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.168,
+   "ex_date": "2016-10-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-08-25",
+   "right": 0.8,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0595,
+   "ex_date": "2018-07-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.114851,
+   "ex_date": "2020-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SJLIC": [
+  {
+   "bonus": 0.1026,
+   "ex_date": "2024-04-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SKBBL": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2013-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-11-24",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2015-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2016-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2017-11-26",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2019-01-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2725,
+   "ex_date": "2019-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2020-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2021-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.26,
+   "ex_date": "2023-03-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.133,
+   "ex_date": "2025-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2025-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2027-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SLBBL": [
+  {
+   "bonus": 0.2739,
+   "ex_date": "2014-10-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2015-06-14",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.342,
+   "ex_date": "2015-12-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.304,
+   "ex_date": "2016-10-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2017-05-31",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1666,
+   "ex_date": "2017-10-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-07-12",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2018-09-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2675,
+   "ex_date": "2019-12-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.123907,
+   "ex_date": "2021-02-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2021-10-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.22,
+   "ex_date": "2023-03-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2024-02-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.135,
+   "ex_date": "2025-04-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SLBSL": [
+  {
+   "bonus": 0.32,
+   "ex_date": "2019-12-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-06-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SMATA": [
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-11-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2018-06-26",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0666,
+   "ex_date": "2018-11-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2019-09-18",
+   "right": 2.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2020-01-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2020-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-12-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-03-15",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.054222,
+   "ex_date": "2024-04-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-02-06",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SMB": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2019-12-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2021-12-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.11,
+   "ex_date": "2023-03-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13,
+   "ex_date": "2024-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.13775,
+   "ex_date": "2024-11-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2025-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SMFBS": [
+  {
+   "bonus": 0.24,
+   "ex_date": "2020-01-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-02-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.323,
+   "ex_date": "2021-12-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2023-03-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-04-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SMH": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2024-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2026-02-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SMHL": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2024-10-04",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2026-09-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SMJC": [
+  {
+   "bonus": 0.0475,
+   "ex_date": "2024-11-11",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SNLI": [
+  {
+   "bonus": 0.238,
+   "ex_date": "2024-05-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-04-18",
+   "right": 0.27,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2025-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SNORL": [
+  {
+   "bonus": 0.1,
+   "ex_date": "2026-09-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SPDL": [
+  {
+   "bonus": 0.0475,
+   "ex_date": "2020-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2021-08-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-07-28",
+   "right": 0.5,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SRLI": [
+  {
+   "bonus": 0.183811,
+   "ex_date": "2024-09-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.012489,
+   "ex_date": "2025-03-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SSHL": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-08-01",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "STC": [
+  {
+   "bonus": 0.35,
+   "ex_date": "2012-04-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2013-04-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2014-03-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2015-03-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-05-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-06-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2018-02-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2019-03-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2020-11-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2021-10-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2022-03-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2023-03-10",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2024-03-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.095,
+   "ex_date": "2026-05-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SWBBL": [
+  {
+   "bonus": 0.05,
+   "ex_date": "2012-02-09",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2013-03-18",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.14,
+   "ex_date": "2013-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.465,
+   "ex_date": "2014-12-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.42,
+   "ex_date": "2015-12-20",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.34,
+   "ex_date": "2016-12-19",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2017-11-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.25,
+   "ex_date": "2018-12-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.26,
+   "ex_date": "2019-12-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.190057,
+   "ex_date": "2021-03-12",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2021-12-21",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-02-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.123599,
+   "ex_date": "2023-12-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1425,
+   "ex_date": "2024-10-25",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.056365,
+   "ex_date": "2025-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "SWMF": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2023-04-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.140051,
+   "ex_date": "2024-08-08",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.06,
+   "ex_date": "2025-01-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0475,
+   "ex_date": "2026-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "TPC": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2025-05-19",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "TRH": [
+  {
+   "bonus": 0.04,
+   "ex_date": "2023-12-28",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "UAIL": [
+  {
+   "bonus": 0.102612,
+   "ex_date": "2024-02-05",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2025-07-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.0,
+   "ex_date": "2026-03-01",
+   "right": 0.1,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.042857,
+   "ex_date": "2026-07-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "UHEWA": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2026-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "ULBSL": [
+  {
+   "bonus": 0.6175,
+   "ex_date": "2023-02-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "UMHL": [
+  {
+   "bonus": 0.07,
+   "ex_date": "2023-03-23",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.07,
+   "ex_date": "2026-04-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "UMRH": [
+  {
+   "bonus": 0.055,
+   "ex_date": "2024-02-16",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.04,
+   "ex_date": "2025-03-07",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-01-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.05,
+   "ex_date": "2026-12-02",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "UNHPL": [
+  {
+   "bonus": 0.045,
+   "ex_date": "2026-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "UPCL": [
+  {
+   "bonus": 0.0855,
+   "ex_date": "2024-01-03",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.09,
+   "ex_date": "2025-09-24",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "UPPER": [
+  {
+   "bonus": 0.0,
+   "ex_date": "2023-08-11",
+   "right": 1.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "USHEC": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2026-12-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "USLB": [
+  {
+   "bonus": 0.178103,
+   "ex_date": "2021-03-31",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.3,
+   "ex_date": "2021-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "VLBS": [
+  {
+   "bonus": 0.15,
+   "ex_date": "2016-11-22",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2017-11-17",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.1,
+   "ex_date": "2018-12-14",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.15,
+   "ex_date": "2019-12-29",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.19,
+   "ex_date": "2021-01-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.20031,
+   "ex_date": "2021-12-27",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  },
+  {
+   "bonus": 0.2,
+   "ex_date": "2023-03-30",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ],
+ "WNLB": [
+  {
+   "bonus": 0.0933,
+   "ex_date": "2022-06-01",
+   "right": 0.0,
+   "right_price": 100.0,
+   "source": "sharesansar"
+  }
+ ]
+}

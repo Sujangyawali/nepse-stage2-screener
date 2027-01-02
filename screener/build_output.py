@@ -2,8 +2,10 @@ import json
 from datetime import datetime
 
 from scraper.config import DOCS_DATA_DIR, TIMEZONE
+from scraper.corporate_actions import load_corporate_actions
 from scraper.sector_filter import load_symbols_meta
 from scraper.storage import known_symbols, load_history
+from screener.adjust import adjust_history
 from screener.indicators import adaptive_ma
 from screener.market import market_direction
 from screener.setups import STATUS_ORDER, evaluate_setup
@@ -14,9 +16,6 @@ RS_TOP_PERCENTILE_THRESHOLD = 70  # "top 30%" of the universe
 CANDIDATE_SCORE_THRESHOLD = 8  # all 8 criteria must pass by default
 
 HISTORY_CHART_SESSIONS = 300
-# Charts are published for every candidate plus the top N rows of the dashboard's default
-# ordering (score, then RS percentile), so near-misses can be inspected too.
-CHART_TOP_N = 20
 
 # Setups (VCP / breakouts) are only looked for in stocks in, or one rule short of, a
 # Stage 2 uptrend — Minervini only buys these patterns in Trend Template stocks.
@@ -152,10 +151,14 @@ def _candidate_changes(block: dict, prev_block: dict | None, prev_date) -> dict:
     }
 
 
-def build_candidates() -> dict:
+def build_candidates() -> tuple:
+    """-> (candidates.json payload, {symbol: adjusted history}, {symbol: adjustments})"""
     meta = load_symbols_meta()
     symbols = _equity_symbols_with_history()
-    histories = {sym: load_history(sym) for sym in symbols}
+    actions = load_corporate_actions()
+    histories, adjustments = {}, {}
+    for sym in symbols:
+        histories[sym], adjustments[sym] = adjust_history(load_history(sym), actions.get(sym, []))
 
     block, as_of_dates = _screen(symbols, histories, meta)
     as_of = max(as_of_dates) if as_of_dates else None
@@ -171,16 +174,10 @@ def build_candidates() -> dict:
         "market": market_direction(histories),
         "changes": changes,
         **block,
-    }, histories
+    }, histories, adjustments
 
 
-def symbols_to_publish_charts(stocks: list, top_n: int = CHART_TOP_N) -> set:
-    """All candidates plus the first `top_n` stocks; `stocks` is already sorted by score
-    then RS percentile, which is also the dashboard table's default order."""
-    return {s["symbol"] for s in stocks if s["is_candidate"]} | {s["symbol"] for s in stocks[:top_n]}
-
-
-def write_history_json(symbol: str, df) -> dict:
+def write_history_json(symbol: str, df, adjustments: list = ()) -> dict:
     # Compute moving averages on the full history first so the trailing display window's
     # early points still get a full lookback (e.g. a 200-window MA needs 200 prior rows) —
     # trimming before computing would starve the first ~200 chart points of their value.
@@ -208,7 +205,9 @@ def write_history_json(symbol: str, df) -> dict:
             entry[f"ama{period}"] = _rounded(ma_tail[period][i])
         series.append(entry)
 
-    return {"symbol": symbol, "series": series}
+    first_date = series[0]["date"] if series else ""
+    shown = [{"date": a["date"], "label": a["label"]} for a in adjustments if a["date"] >= first_date]
+    return {"symbol": symbol, "adjustments": shown, "series": series}
 
 
 def pd_isna(value) -> bool:
@@ -229,6 +228,18 @@ def _json_safe(value):
     if isinstance(value, float) and value != value:
         return None
     return value
+
+
+def _chart_json(chart: dict) -> str:
+    """Compact JSON with one session per line: small files, and small daily git diffs."""
+    def compact(value):
+        return json.dumps(_json_safe(value), separators=(",", ":"))
+
+    sessions = ",\n".join(compact(point) for point in chart["series"])
+    return (
+        f'{{"symbol":{compact(chart["symbol"])},"adjustments":{compact(chart["adjustments"])},'
+        f'"series":[\n{sessions}\n]}}\n'
+    )
 
 
 def build_market_activity(histories: dict, stocks: list, as_of_trading_date, top_n: int = ACTIVITY_TOP_N) -> dict:
@@ -333,8 +344,8 @@ def build_setups(histories: dict, stocks: list, as_of_trading_date, min_score: i
     }
 
 
-def run(write_history_for_all: bool = False) -> dict:
-    candidates, histories = build_candidates()
+def run() -> dict:
+    candidates, histories, adjustments = build_candidates()
 
     DOCS_DATA_DIR.mkdir(parents=True, exist_ok=True)
     history_dir = DOCS_DATA_DIR / "history"
@@ -348,26 +359,14 @@ def run(write_history_for_all: bool = False) -> dict:
     setups = build_setups(histories, candidates["stocks"], candidates["as_of_trading_date"])
     (DOCS_DATA_DIR / "setups.json").write_text(json.dumps(_json_safe(setups), indent=2))
 
-    if write_history_for_all:
-        symbols_to_chart = set(histories.keys())
-    else:
-        symbols_to_chart = symbols_to_publish_charts(candidates["stocks"])
-        symbols_to_chart |= {s["symbol"] for s in activity["stocks"]}
-        symbols_to_chart |= {s["symbol"] for s in setups["stocks"]}
-        # Drop charts for symbols that no longer qualify, so the site never serves
-        # a stale history file computed by an older run (or an older MA formula).
-        for stale in history_dir.glob("*.json"):
-            if stale.stem not in symbols_to_chart:
-                stale.unlink()
-
-    charted = []
-    for symbol in symbols_to_chart:
-        df = histories.get(symbol)
-        if df is None or df.empty:
-            continue
-        chart_data = write_history_json(symbol, df)
-        (history_dir / f"{symbol}.json").write_text(json.dumps(_json_safe(chart_data), indent=2))
-        charted.append(symbol)
+    charted = [symbol for symbol, df in histories.items() if not df.empty]
+    for symbol in charted:
+        chart_data = write_history_json(symbol, histories[symbol], adjustments[symbol])
+        (history_dir / f"{symbol}.json").write_text(_chart_json(chart_data))
+    # Drop charts for symbols no longer in the universe, so the site never serves stale ones.
+    for stale in history_dir.glob("*.json"):
+        if stale.stem not in charted:
+            stale.unlink()
 
     # The dashboard uses chart_symbols to decide which rows open an inline chart preview.
     meta = {
@@ -383,9 +382,7 @@ def run(write_history_for_all: bool = False) -> dict:
 
 
 if __name__ == "__main__":
-    import sys
-
-    result = run(write_history_for_all="--all-history" in sys.argv)
+    result = run()
     print(
         f"universe_size={result['universe_size']} "
         f"candidates={result['candidates_count']} "

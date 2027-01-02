@@ -46,7 +46,7 @@
     })).filter((b) => b.close !== null && b.close !== undefined);
   }
 
-  function legendHtml(bar, prev, point) {
+  function legendHtml(bar, prev, point, adjustment) {
     const change = prev ? (bar.close / prev.close - 1) * 100 : null;
     const color = bar.close >= bar.open ? UP : DOWN;
     const amas = MA_PERIODS.map((p) => `
@@ -62,11 +62,13 @@
         ${change === null ? "" : `<b style="color:${change >= 0 ? UP : DOWN}">${change >= 0 ? "+" : ""}${fmt(change)}%</b>`}
         <span>Vol <b>${fmtVolume(bar.volume)}</b></span>
       </div>
-      <div class="lg-row">${amas}</div>`;
+      <div class="lg-row">${amas}</div>
+      ${adjustment ? `<div class="lg-row"><span>Ex-date: <b>${adjustment}</b> — earlier prices adjusted</span></div>` : ""}`;
   }
 
   /**
-   * Draw `history` ({series: [{date, open, high, low, close, volume, ama20..ama200}]}) into
+   * Draw `history` ({series: [{date, open, high, low, close, volume, ama20..ama200}],
+   * adjustments: [{date, label}]}, prices already adjusted for bonus/rights) into
    * `container`, with the OHLC/AMA readout in `legend`. Returns {reset, destroy}, or null
    * when there is nothing to draw.
    */
@@ -94,6 +96,16 @@
     });
     candles.priceScale().applyOptions({ scaleMargins: { top: 0.14, bottom: 0.24 } });
     candles.setData(bars.map(({ time, open, high, low, close }) => ({ time, open, high, low, close })));
+    // "A" under the candle on each bonus/rights ex-date; the legend spells it out on hover.
+    const adjustments = (history.adjustments || []).filter((a) => indexByTime.has(a.date));
+    const adjustmentByDate = new Map();
+    adjustments.forEach((a) => {
+      const earlier = adjustmentByDate.get(a.date);
+      adjustmentByDate.set(a.date, earlier ? `${earlier}, ${a.label}` : a.label);
+    });
+    candles.setMarkers([...adjustmentByDate.keys()].sort().map((time) => ({
+      time, position: "belowBar", shape: "circle", color: "#42a5f5", text: "A",
+    })));
     if (opts.setup) {
       candles.createPriceLine({ price: opts.setup.pivot, color: "#42a5f5", lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: "Pivot" });
       candles.createPriceLine({ price: opts.setup.stop, color: DOWN, lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: "Stop" });
@@ -132,7 +144,7 @@
     const last = bars.length - 1;
     const renderLegend = (idx) => {
       const bar = bars[idx];
-      legend.innerHTML = bar ? legendHtml(bar, bars[idx - 1], pointByDate.get(bar.time) || {}) : "";
+      legend.innerHTML = bar ? legendHtml(bar, bars[idx - 1], pointByDate.get(bar.time) || {}, adjustmentByDate.get(bar.time)) : "";
     };
     const reset = () => {
       chart.timeScale().setVisibleLogicalRange({ from: Math.max(0, last - opts.initialBars), to: last + 4 });

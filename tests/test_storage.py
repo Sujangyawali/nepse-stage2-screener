@@ -49,3 +49,16 @@ def test_known_symbols_lists_csv_stems(tmp_path, monkeypatch):
     storage.upsert_rows("AAA", [{"date": "2026-07-20", "open": 1, "high": 1, "low": 1, "close": 1, "volume": 1, "source": "daily_scrape"}])
     storage.upsert_rows("BBB", [{"date": "2026-07-20", "open": 1, "high": 1, "low": 1, "close": 1, "volume": 1, "source": "daily_scrape"}])
     assert storage.known_symbols() == ["AAA", "BBB"]
+
+
+def test_insert_missing_rows_never_overwrites(tmp_path, monkeypatch):
+    monkeypatch.setattr(storage, "HISTORY_DIR", tmp_path)
+    kept = {"date": "2026-07-20", "open": 1, "high": 1, "low": 1, "close": 104, "volume": 5, "turnover": 520, "transactions": 3, "source": "daily_scrape"}
+    storage.upsert_rows("TEST", [kept])
+
+    feed = [{"date": d, "open": 9, "high": 9, "low": 9, "close": 9, "volume": 9, "source": "backfill_api"} for d in ("2026-07-19", "2026-07-20")]
+    assert storage.insert_missing_rows("TEST", feed) == 1
+
+    df = storage.load_history("TEST")
+    assert list(df["close"]) == [9, 104]
+    assert df.iloc[1]["turnover"] == 520

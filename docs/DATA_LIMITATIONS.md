@@ -11,30 +11,30 @@ This is enough for the 200-day moving average the Trend Template needs, but stoc
 or actively traded for less time than that will show as "insufficient history" rather than
 being scored.
 
-## Corporate actions are NOT price-adjusted
+## Prices are adjusted for bonus and rights shares
 
-NEPSE listed companies frequently issue bonus shares and rights shares. Historical closing
-prices on sharesansar (and everywhere else we could find) are **not retroactively adjusted**
-for these events. A large bonus/rights issuance causes a mechanical, one-day price drop that
-has nothing to do with the company's actual performance — but it looks identical to a real
-crash in the raw price series.
+A bonus or rights issue causes a mechanical one-day price drop that has nothing to do with the
+company's performance. Prices before each ex-date are scaled down by the same formula NEPSE
+uses for that day's previous close, so charts, moving averages, 52-week highs/lows, relative
+strength and setups are all comparable across the event. An "A" on the chart marks each
+ex-date. This means **older prices shown here differ from what the stock traded at then**;
+prices since the latest ex-date are as traded.
 
-This screener flags a `possible_corporate_action_gap` warning when a single-session price
-move is larger than NEPSE's circuit-breaker bands would normally allow, since that's the
-practical fingerprint of an unadjusted ex-date gap. **This is a heuristic warning, not a
-correction** — moving averages, 52-week highs/lows, and relative strength for flagged stocks
-may be distorted around the gap date. Always check a flagged stock's actual news/corporate
-action history before trusting its scorecard.
+Cash dividends are not adjusted for, which matches NEPSE's own previous close. Event dates and
+ratios come from sharesansar.com. If a move of more than 18% in one session isn't explained by
+a known event, the stock still gets a `possible_corporate_action_gap` warning; check its news
+before trusting its scorecard.
+
+## Sessions filled in later
+
+If the daily job starts too late to catch a session, that day is filled in afterwards from the
+chart feed. Those days have no turnover or transaction counts.
 
 ## Moving averages match NepseAlpha's "Moving Average Adaptive"
 
 The AMA 20/50/150/200 values are computed exactly like the "Moving Average Adaptive"
 indicator on NepseAlpha's **daily (1D)** chart. Compare against the 1D chart — the 1h or
 other timeframes use different bars and will show different values.
-
-Small differences can still appear for stocks that had a bonus or rights issue in the past
-year or so: NepseAlpha adjusts old prices for these, and our price history isn't adjusted
-(see above), which mostly affects AMA 150 and AMA 200.
 
 With this indicator a longer period reacts *faster* than a shorter one, so in a strong
 uptrend AMA 200 sits closest to price. Because of that, the Trend Template here checks that

@@ -48,7 +48,7 @@ def test_build_candidates_single_ama_block(tmp_path, monkeypatch):
     storage.upsert_rows("UPTREND", _synthetic_history(300, seed=1).to_dict("records"))
     storage.upsert_rows("SHORT", _synthetic_history(150, seed=2).to_dict("records"))
 
-    candidates, _ = build_candidates()
+    candidates, *_ = build_candidates()
 
     assert "sma" not in candidates and "ama" not in candidates
     assert candidates["universe_size"] == 2
@@ -74,17 +74,6 @@ def test_write_history_json_includes_ohlcv_for_candlesticks():
     assert point["volume"] == 249.0
     # values are rounded so the published JSON stays compact
     assert point["ama200"] == round(point["ama200"], 4)
-
-
-def test_charts_published_for_top_n_plus_all_candidates():
-    from screener.build_output import symbols_to_publish_charts
-
-    stocks = [{"symbol": f"S{i}", "is_candidate": i < 3} for i in range(30)]
-    stocks[25]["is_candidate"] = True  # a candidate ranked outside the top N still gets a chart
-
-    published = symbols_to_publish_charts(stocks, top_n=20)
-
-    assert published == {f"S{i}" for i in range(20)} | {"S25"}
 
 
 def test_rank_key_orders_by_score_then_rs_then_52w_high():
@@ -170,7 +159,7 @@ def test_illiquid_stock_is_not_a_candidate_even_at_8_of_8(tmp_path, monkeypatch)
     storage.upsert_rows("LIQ", liquid.to_dict("records"))
     storage.upsert_rows("THIN", thin.to_dict("records"))
 
-    candidates, _ = build_candidates()
+    candidates, *_ = build_candidates()
     by_symbol = {s["symbol"]: s for s in candidates["stocks"]}
 
     assert by_symbol["THIN"]["data_quality"]["liquid"] is False

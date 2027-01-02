@@ -59,6 +59,15 @@ def upsert_rows(symbol: str, new_rows: list) -> pd.DataFrame:
     return combined
 
 
+def insert_missing_rows(symbol: str, new_rows: list) -> int:
+    """Add only the dates not stored yet; existing rows are never touched. Returns how many."""
+    stored = set(load_history(symbol)["date"])
+    missing = [row for row in new_rows if pd.Timestamp(row["date"]) not in stored]
+    if missing:
+        upsert_rows(symbol, missing)
+    return len(missing)
+
+
 def known_symbols() -> list:
     if not HISTORY_DIR.exists():
         return []

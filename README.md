@@ -13,6 +13,7 @@ NEPSE has no public official API, so this project scrapes public pages instead:
   (AMA 20/50/150/200)** — the "Moving Average Adaptive" indicator exactly as NepseAlpha's daily chart computes it
 (TradingView Charting Library's built-in `Moving Average Adaptive@tv-basicstudies-1`), so the values on the
   dashboard can be checked against NepseAlpha's 1D chart.
+- Prices are back-adjusted for bonus and rights shares, in both the charts and the screener.
 - Results are published as JSON and rendered by a static dashboard on GitHub Pages — no backend server.
 
 See [TECHNICAL_DESIGN.md](TECHNICAL_DESIGN.md) for the full architecture, data model,
@@ -33,6 +34,7 @@ python -m scraper.fetch_today --dry-run
 # can exclude mutual funds/debentures/promoter shares, then backfill history
 python -m scraper.sector_filter
 python -m scraper.fetch_backfill NABIL ADBL ...   # or loop over scraper.storage.known_symbols()
+python -m scraper.corporate_actions               # bonus/rights events for price adjustment
 
 # Run the full daily pipeline (scrape -> screen -> write docs/data/*.json).
 # This never commits to git itself — that's a separate step the CI workflow does.

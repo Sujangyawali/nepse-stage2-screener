@@ -1,9 +1,21 @@
 import json
 from datetime import datetime
 
+import pytest
+
+import scraper.corporate_actions as corporate_actions
+import scraper.storage as storage
+import scripts.run_daily as run_daily
 from scraper.config import TIMEZONE
 
-import scripts.run_daily as run_daily
+
+@pytest.fixture(autouse=True)
+def offline(tmp_path, monkeypatch):
+    """No test here may reach the network or the real data files."""
+    monkeypatch.setattr(storage, "HISTORY_DIR", tmp_path / "history")
+    monkeypatch.setattr(corporate_actions, "CORPORATE_ACTIONS_PATH", tmp_path / "corporate_actions.json")
+    monkeypatch.setattr(run_daily, "find_missed_sessions", lambda before: [])
+    monkeypatch.setattr(corporate_actions, "fetch_events", lambda symbols: ({}, {s: "offline" for s in symbols}))
 
 
 def test_noop_when_as_of_date_unchanged(tmp_path, monkeypatch):
@@ -87,3 +99,85 @@ def test_previous_session_is_stored_during_next_days_trading_hours():
     # A run at 13:00 while the page still shows yesterday (e.g. before the update) is fine.
     now = datetime(2026, 12, 1, 13, 0, tzinfo=TIMEZONE)
     assert run_daily._session_still_open("2026-11-30", now) is False
+
+
+# ---- Missed sessions and bonus/rights detection ---------------------------------------
+
+
+def _bar(day, close):
+    return {"date": day, "open": close, "high": close, "low": close, "close": close, "volume": 10, "source": "t"}
+
+
+def _event(day, bonus=0.0, right=0.0):
+    return {"ex_date": day, "bonus": bonus, "right": right, "right_price": 100.0, "source": "sharesansar"}
+
+
+def _official(monkeypatch, events):
+    asked = []
+
+    def fetch(symbols):
+        asked.extend(symbols)
+        return {s: events.get(s, []) for s in symbols}, {}
+
+    monkeypatch.setattr(corporate_actions, "fetch_events", fetch)
+    return asked
+
+
+SAHAS_ROW = {"symbol": "SAHAS", "close": 392.9, "prev_close": 365.81}
+
+
+def test_adjusted_prev_close_records_the_official_event(monkeypatch):
+    storage.upsert_rows("SAHAS", [_bar("2026-12-31", 718.5)])
+    storage.upsert_rows("NABIL", [_bar("2026-12-31", 561.0)])
+    asked = _official(monkeypatch, {"SAHAS": [_event("2027-01-01", 0.2375, 1.0), _event("2027-06-01", 0.5)]})
+
+    rows = [SAHAS_ROW, {"symbol": "NABIL", "close": 564.0, "prev_close": 561.0}]
+    assert run_daily.update_corporate_actions(rows, "2027-01-01", [], True) == ["SAHAS"]
+
+    assert asked == ["SAHAS"]  # an unchanged Prev. Close costs no request
+    # The event still in the future isn't stored.
+    assert corporate_actions.load_corporate_actions() == {"SAHAS": [_event("2027-01-01", 0.2375, 1.0)]}
+
+
+@pytest.mark.parametrize("events", [[], [_event("2027-01-01", 0.05)]])
+def test_falls_back_to_the_observed_factor(monkeypatch, events):
+    storage.upsert_rows("SAHAS", [_bar("2026-12-31", 718.5)])
+    _official(monkeypatch, {"SAHAS": events})
+
+    run_daily.update_corporate_actions([SAHAS_ROW], "2027-01-01", [], True)
+
+    [stored] = corporate_actions.load_corporate_actions()["SAHAS"]
+    assert stored["factor"] == pytest.approx(365.81 / 718.5, abs=1e-6)
+    assert (stored["after"], stored["ex_date"]) == ("2026-12-31", "2027-01-01")
+
+
+def test_observed_factor_survives_a_failed_event_lookup():
+    storage.upsert_rows("SAHAS", [_bar("2026-12-31", 718.5)])
+    run_daily.update_corporate_actions([SAHAS_ROW], "2027-01-01", [], True)
+    assert "factor" in corporate_actions.load_corporate_actions()["SAHAS"][0]
+
+
+def test_no_observed_factor_when_history_may_have_a_hole(monkeypatch):
+    # A missing session makes an ordinary price move look like an adjustment.
+    storage.upsert_rows("NABIL", [_bar("2026-12-29", 600.0)])
+    _official(monkeypatch, {})
+    row = {"symbol": "NABIL", "close": 564.0, "prev_close": 561.0}
+    run_daily.update_corporate_actions([row], "2027-01-01", [], False)
+    assert corporate_actions.load_corporate_actions() == {}
+
+
+def test_missed_session_refreshes_every_symbol(monkeypatch):
+    storage.upsert_rows("NABIL", [_bar("2026-12-31", 561.0)])
+    asked = _official(monkeypatch, {"NABIL": [_event("2026-12-30", 0.05)]})
+    row = {"symbol": "NABIL", "close": 564.0, "prev_close": 561.0}
+    run_daily.update_corporate_actions([row], "2027-01-01", ["2026-12-30"], True)
+    assert asked == ["NABIL"]
+    assert corporate_actions.load_corporate_actions()["NABIL"][0]["bonus"] == 0.05
+
+
+def test_feed_failure_does_not_stop_the_run(monkeypatch):
+    def broken(before):
+        raise run_daily.BackfillError("down")
+
+    monkeypatch.setattr(run_daily, "find_missed_sessions", broken)
+    assert run_daily._fill_missed_sessions(["NABIL"], "2027-01-01") == ([], False)

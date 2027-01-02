@@ -51,8 +51,8 @@
     let html = "";
     if (stock.data_quality && stock.data_quality.possible_corporate_action_gap) {
       html +=
-        '<p class="badge warn">Warning: a large single-day price jump was detected — ' +
-        "possibly an unadjusted bonus/rights share issuance. Moving averages and 52-week " +
+        '<p class="badge warn">Warning: a large single-day price jump was detected that ' +
+        "no known bonus or rights issue explains. Moving averages and 52-week " +
         'range may be distorted. See <a href="DATA_LIMITATIONS.md">data limitations</a>.</p>';
     }
     if (stock.data_quality && stock.data_quality.liquid === false) {

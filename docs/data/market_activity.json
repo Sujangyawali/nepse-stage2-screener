@@ -12,7 +12,7 @@
       "name": "Sahas Urja Limited",
       "sector": "Hydropower",
       "close": 392.9,
-      "change_pct": -45.32,
+      "change_pct": 7.41,
       "volume": 1036891.0,
       "transactions": 5474.0,
       "turnover": 403928418.0,
@@ -26,9 +26,9 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 258,
-      "score": 0,
-      "is_candidate": false
+      "screener_rank": 5,
+      "score": 8,
+      "is_candidate": true
     },
     {
       "symbol": "GHL",
@@ -49,7 +49,7 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 36,
+      "screener_rank": 39,
       "score": 3,
       "is_candidate": false
     },
@@ -95,7 +95,7 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 10,
+      "screener_rank": 11,
       "score": 7,
       "is_candidate": false
     },
@@ -118,7 +118,7 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 6,
+      "screener_rank": 9,
       "score": 8,
       "is_candidate": true
     },
@@ -141,7 +141,7 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 8,
+      "screener_rank": 10,
       "score": 7,
       "is_candidate": false
     },
@@ -183,7 +183,7 @@
         "volume",
         "transactions"
       ],
-      "screener_rank": 11,
+      "screener_rank": 13,
       "score": 7,
       "is_candidate": false
     },
@@ -204,7 +204,7 @@
         "transactions",
         "turnover"
       ],
-      "screener_rank": 54,
+      "screener_rank": 63,
       "score": 2,
       "is_candidate": false
     },
@@ -225,7 +225,7 @@
         "volume",
         "turnover"
       ],
-      "screener_rank": 148,
+      "screener_rank": 143,
       "score": 0,
       "is_candidate": false
     },
@@ -244,7 +244,7 @@
       "categories": [
         "transactions"
       ],
-      "screener_rank": 116,
+      "screener_rank": 133,
       "score": 1,
       "is_candidate": false
     },
@@ -263,7 +263,7 @@
       "categories": [
         "volume"
       ],
-      "screener_rank": 14,
+      "screener_rank": 16,
       "score": 7,
       "is_candidate": false
     },
@@ -282,7 +282,7 @@
       "categories": [
         "turnover"
       ],
-      "screener_rank": 24,
+      "screener_rank": 27,
       "score": 5,
       "is_candidate": false
     },
@@ -291,7 +291,7 @@
       "name": "Hathway Investment Nepal Limited",
       "sector": "Investment",
       "close": 365.0,
-      "change_pct": -6.51,
+      "change_pct": 0.6,
       "volume": 81986.0,
       "transactions": 505.0,
       "turnover": 30184361.4,
@@ -301,7 +301,7 @@
       "categories": [
         "transactions"
       ],
-      "screener_rank": 273,
+      "screener_rank": 271,
       "score": 0,
       "is_candidate": false
     }

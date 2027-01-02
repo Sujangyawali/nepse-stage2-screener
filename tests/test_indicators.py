@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from screener.adjust import adjust_history
 from screener.indicators import adaptive_ma, is_trending_up, week52_high_low
 
 
@@ -67,17 +68,16 @@ def test_adaptive_ma_short_series_all_nan():
 def test_adaptive_ma_matches_nepsealpha_chart_for_hdl():
     """Golden values read off NepseAlpha's 1D HDL chart for the 2026-11-26 candle.
 
-    20 and 50 match to the paisa. 150 and 200 drift slightly because NepseAlpha
-    back-adjusts prices for HDL's 20% bonus (pre-2025-11-06 closes / 1.2) while our
-    sharesansar history is unadjusted; on NepseAlpha's own adjusted closes, all four
-    periods match exactly.
+    NepseAlpha back-adjusts prices for HDL's 20% bonus (ex-date 2025-11-06), and so do we.
     """
     csv_path = Path(__file__).resolve().parents[1] / "data" / "history" / "HDL.csv"
-    df = pd.read_csv(csv_path)
-    close = df.loc[df["date"] <= "2026-11-26", "close"].reset_index(drop=True)
-    assert len(close) == 394  # guards against the fixture history being rewritten
+    raw = pd.read_csv(csv_path, parse_dates=["date"])
+    raw = raw[raw["date"] <= "2026-11-26"].reset_index(drop=True)
+    assert len(raw) == 395  # guards against the fixture history being rewritten
+    bonus = {"ex_date": "2025-11-06", "bonus": 0.2, "right": 0.0, "right_price": 100.0}
+    close = adjust_history(raw, [bonus])[0]["close"]
 
     assert adaptive_ma(close, 20).iloc[-1] == pytest.approx(1319.78, abs=0.02)
     assert adaptive_ma(close, 50).iloc[-1] == pytest.approx(1328.98, abs=0.02)
-    assert adaptive_ma(close, 150).iloc[-1] == pytest.approx(1320.02, rel=0.005)
-    assert adaptive_ma(close, 200).iloc[-1] == pytest.approx(1314.20, rel=0.005)
+    assert adaptive_ma(close, 150).iloc[-1] == pytest.approx(1320.02, abs=0.02)
+    assert adaptive_ma(close, 200).iloc[-1] == pytest.approx(1314.20, abs=0.02)
